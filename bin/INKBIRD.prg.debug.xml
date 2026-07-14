@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+<manifest filename="C:\Users\razva\Desktop\INKBIRD\INKBIRD\manifest.xml"/>
+<pcToLineNum>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="1" lineNum="3" parent="globals/INKBIRDApp" pc="268435460" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="2" lineNum="4" parent="globals/DataFieldBleDelegate" pc="268435479" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="2" lineNum="8" parent="globals/DataFieldBleDelegate" pc="268435497" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="2" lineNum="9" parent="globals/DataFieldBleDelegate" pc="268435525" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="3" lineNum="6" parent="globals/InkbirdDataField" pc="268435554" symbol="&lt;init&gt;"/>
+<entry filename="c:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\bin\\gen\\006-B3888-00\\source\\Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435573" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="5" lineNum="10" parent="globals/INKBIRDApp" pc="268435597" symbol="onStart"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="6" lineNum="12" parent="globals/INKBIRDApp" pc="268435600" symbol="getInitialView"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="6" lineNum="13" parent="globals/INKBIRDApp" pc="268435602" symbol="getInitialView"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="6" lineNum="14" parent="globals/INKBIRDApp" pc="268435632" symbol="getInitialView"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="7" lineNum="6" parent="globals/INKBIRDApp" pc="268435655" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="7" lineNum="7" parent="globals/INKBIRDApp" pc="268435657" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\INKBIRDApp.mc" id="8" lineNum="17" parent="globals/INKBIRDApp" pc="268435676" symbol="onStop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="9" lineNum="60" parent="globals/DataFieldBleDelegate" pc="268435679" symbol="disconnectCurrentDevice"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="9" lineNum="61" parent="globals/DataFieldBleDelegate" pc="268435681" symbol="disconnectCurrentDevice"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="9" lineNum="62" parent="globals/DataFieldBleDelegate" pc="268435694" symbol="disconnectCurrentDevice"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="9" lineNum="63" parent="globals/DataFieldBleDelegate" pc="268435718" symbol="disconnectCurrentDevice"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="46" parent="globals/DataFieldBleDelegate" pc="268435731" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="51" parent="globals/DataFieldBleDelegate" pc="268435735" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="52" parent="globals/DataFieldBleDelegate" pc="268435753" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="53" parent="globals/DataFieldBleDelegate" pc="268435772" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="54" parent="globals/DataFieldBleDelegate" pc="268435779" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="10" lineNum="57" parent="globals/DataFieldBleDelegate" pc="268435805" symbol="onCharacteristicRead"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="31" parent="globals/DataFieldBleDelegate" pc="268435818" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="32" parent="globals/DataFieldBleDelegate" pc="268435822" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="33" parent="globals/DataFieldBleDelegate" pc="268435833" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="34" parent="globals/DataFieldBleDelegate" pc="268435843" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="35" parent="globals/DataFieldBleDelegate" pc="268435864" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="36" parent="globals/DataFieldBleDelegate" pc="268435871" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="37" parent="globals/DataFieldBleDelegate" pc="268435892" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="38" parent="globals/DataFieldBleDelegate" pc="268435899" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="41" parent="globals/DataFieldBleDelegate" pc="268435920" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="11" lineNum="42" parent="globals/DataFieldBleDelegate" pc="268435931" symbol="onConnectedStateChanged"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="12" lineNum="13" parent="globals/DataFieldBleDelegate" pc="268435944" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="12" lineNum="14" parent="globals/DataFieldBleDelegate" pc="268435946" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="12" lineNum="15" parent="globals/DataFieldBleDelegate" pc="268435964" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="18" parent="globals/DataFieldBleDelegate" pc="268435975" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="19" parent="globals/DataFieldBleDelegate" pc="268435979" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="20" parent="globals/DataFieldBleDelegate" pc="268435999" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="21" parent="globals/DataFieldBleDelegate" pc="268436017" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="22" parent="globals/DataFieldBleDelegate" pc="268436021" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="23" parent="globals/DataFieldBleDelegate" pc="268436040" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="24" parent="globals/DataFieldBleDelegate" pc="268436061" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\DataFieldBleDelegate.mc" id="13" lineNum="25" parent="globals/DataFieldBleDelegate" pc="268436086" symbol="onScanResults"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="5" parent="globals/InkbirdParser" pc="268436110" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="6" parent="globals/InkbirdParser" pc="268436122" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="6" parent="globals/InkbirdParser" pc="268436147" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="8" parent="globals/InkbirdParser" pc="268436152" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="9" parent="globals/InkbirdParser" pc="268436156" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="9" parent="globals/InkbirdParser" pc="268436176" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="13" parent="globals/InkbirdParser" pc="268436181" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="17" parent="globals/InkbirdParser" pc="268436231" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="20" parent="globals/InkbirdParser" pc="268436250" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="24" parent="globals/InkbirdParser" pc="268436300" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="26" parent="globals/InkbirdParser" pc="268436319" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="27" parent="globals/InkbirdParser" pc="268436355" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdParser.mc" id="14" lineNum="30" parent="globals/InkbirdParser" pc="268436371" symbol="parsePayload"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="54" parent="globals/InkbirdDataField" pc="268436373" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="56" parent="globals/InkbirdDataField" pc="268436377" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="57" parent="globals/InkbirdDataField" pc="268436423" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="59" parent="globals/InkbirdDataField" pc="268436447" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="67" parent="globals/InkbirdDataField" pc="268436539" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="69" parent="globals/InkbirdDataField" pc="268436557" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="70" parent="globals/InkbirdDataField" pc="268436569" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="71" parent="globals/InkbirdDataField" pc="268436585" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="15" lineNum="72" parent="globals/InkbirdDataField" pc="268436589" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="77" parent="globals/InkbirdDataField" pc="268436612" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="78" parent="globals/InkbirdDataField" pc="268436614" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="79" parent="globals/InkbirdDataField" pc="268436652" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="80" parent="globals/InkbirdDataField" pc="268436668" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="83" parent="globals/InkbirdDataField" pc="268436684" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="84" parent="globals/InkbirdDataField" pc="268436710" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="86" parent="globals/InkbirdDataField" pc="268436739" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="87" parent="globals/InkbirdDataField" pc="268436765" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="90" parent="globals/InkbirdDataField" pc="268436797" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="16" lineNum="91" parent="globals/InkbirdDataField" pc="268436807" symbol="onDataReceived"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="17" lineNum="50" parent="globals/InkbirdDataField" pc="268436824" symbol="onLayout"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="17" lineNum="51" parent="globals/InkbirdDataField" pc="268436826" symbol="onLayout"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="94" parent="globals/InkbirdDataField" pc="268436827" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="96" parent="globals/InkbirdDataField" pc="268436831" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="97" parent="globals/InkbirdDataField" pc="268436842" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="98" parent="globals/InkbirdDataField" pc="268436863" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="99" parent="globals/InkbirdDataField" pc="268436876" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="102" parent="globals/InkbirdDataField" pc="268436900" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="103" parent="globals/InkbirdDataField" pc="268436910" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="104" parent="globals/InkbirdDataField" pc="268436937" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="18" lineNum="105" parent="globals/InkbirdDataField" pc="268436941" symbol="triggerBlePollLoop"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="109" parent="globals/InkbirdDataField" pc="268436964" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="110" parent="globals/InkbirdDataField" pc="268436966" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="111" parent="globals/InkbirdDataField" pc="268436978" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="114" parent="globals/InkbirdDataField" pc="268436993" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="115" parent="globals/InkbirdDataField" pc="268437012" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="116" parent="globals/InkbirdDataField" pc="268437029" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="117" parent="globals/InkbirdDataField" pc="268437042" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="19" lineNum="119" parent="globals/InkbirdDataField" pc="268437057" symbol="compute"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="22" parent="globals/InkbirdDataField" pc="268437059" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="23" parent="globals/InkbirdDataField" pc="268437063" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="27" parent="globals/InkbirdDataField" pc="268437081" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="33" parent="globals/InkbirdDataField" pc="268437153" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="34" parent="globals/InkbirdDataField" pc="268437157" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="39" parent="globals/InkbirdDataField" pc="268437178" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="45" parent="globals/InkbirdDataField" pc="268437250" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="20" lineNum="46" parent="globals/InkbirdDataField" pc="268437254" symbol="initialize"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="21" lineNum="152" parent="globals/InkbirdDataField" pc="268437276" symbol="onHide"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="21" lineNum="154" parent="globals/InkbirdDataField" pc="268437280" symbol="onHide"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="21" lineNum="155" parent="globals/InkbirdDataField" pc="268437301" symbol="onHide"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="21" lineNum="156" parent="globals/InkbirdDataField" pc="268437314" symbol="onHide"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="21" lineNum="158" parent="globals/InkbirdDataField" pc="268437341" symbol="onHide"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="123" parent="globals/InkbirdDataField" pc="268437358" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="124" parent="globals/InkbirdDataField" pc="268437362" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="125" parent="globals/InkbirdDataField" pc="268437375" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="126" parent="globals/InkbirdDataField" pc="268437394" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="128" parent="globals/InkbirdDataField" pc="268437406" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="129" parent="globals/InkbirdDataField" pc="268437432" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="131" parent="globals/InkbirdDataField" pc="268437451" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="132" parent="globals/InkbirdDataField" pc="268437464" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="133" parent="globals/InkbirdDataField" pc="268437477" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="136" parent="globals/InkbirdDataField" pc="268437487" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="137" parent="globals/InkbirdDataField" pc="268437494" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="139" parent="globals/InkbirdDataField" pc="268437501" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="140" parent="globals/InkbirdDataField" pc="268437514" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="142" parent="globals/InkbirdDataField" pc="268437547" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="143" parent="globals/InkbirdDataField" pc="268437560" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="146" parent="globals/InkbirdDataField" pc="268437593" symbol="onUpdate"/>
+<entry filename="C:\\Users\\razva\\Desktop\\INKBIRD\\INKBIRD\\source\\InkbirdDataField.mc" id="22" lineNum="149" parent="globals/InkbirdDataField" pc="268437606" symbol="onUpdate"/>
+</pcToLineNum>
+<symbolTable>
+<entry id="8388639" module="true" symbol="Graphics"/>
+<entry field="true" id="18" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_bleInitialized&gt;"/>
+<entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+<entry id="8389849" symbol="units"/>
+<entry field="true" id="11" symbol="&lt;globals/DataFieldBleDelegate/&lt;&gt;CHAR_UUID&gt;"/>
+<entry field="true" id="14" symbol="&lt;globals/DataFieldBleDelegate/&lt;&gt;_outputCallback&gt;"/>
+<entry id="7" object="true" symbol="INKBIRDApp"/>
+<entry id="8391342" symbol="endianness"/>
+<entry field="true" id="8388611" module="true" symbol="Toybox"/>
+<entry id="8391256" method="true" symbol="onScanResults"/>
+<entry field="true" id="29" symbol="AppName"/>
+<entry id="5" module="true" symbol="globals/Rez/Strings"/>
+<entry id="9" module="true" symbol="InkbirdParser"/>
+<entry id="8388648" module="true" symbol="WatchUi"/>
+<entry field="true" id="17" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_bleDelegate&gt;"/>
+<entry id="3" module="true" symbol="globals/Rez"/>
+<entry field="true" id="33" symbol="fit_units"/>
+<entry id="8391259" method="true" symbol="onCharacteristicRead"/>
+<entry id="8389124" method="true" symbol="onUpdate"/>
+<entry field="true" id="10" symbol="&lt;globals/INKBIRDApp/&lt;&gt;_dataFieldInstance&gt;"/>
+<entry id="8388771" module="true" object="true" symbol="Drawables"/>
+<entry id="25" method="true" symbol="onDataReceived"/>
+<entry id="8391258" method="true" symbol="onConnectedStateChanged"/>
+<entry id="8389122" method="true" symbol="onLayout"/>
+<entry id="15" method="true" symbol="disconnectCurrentDevice"/>
+<entry id="2" module="true" symbol="globals/InkbirdParser"/>
+<entry id="16" method="true" symbol="parsePayload"/>
+<entry id="8389137" method="true" symbol="compute"/>
+<entry field="true" id="24" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_tempValue&gt;"/>
+<entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+<entry field="true" id="32" symbol="fit_label"/>
+<entry id="8391337" symbol="offset"/>
+<entry field="true" id="31" symbol="fit_hum_units"/>
+<entry id="8388769" module="true" object="true" symbol="Rez"/>
+<entry id="8388640" module="true" symbol="Lang"/>
+<entry field="true" id="28" symbol="LauncherIcon"/>
+<entry id="8388610" symbol="statics"/>
+<entry id="26" method="true" symbol="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;"/>
+<entry id="8389350" module="true" symbol="globals"/>
+<entry field="true" id="13" symbol="&lt;globals/DataFieldBleDelegate/&lt;&gt;_activeDevice&gt;"/>
+<entry id="8391334" symbol="uuid"/>
+<entry id="8388770" module="true" object="true" symbol="Strings"/>
+<entry id="8388702" method="true" symbol="initialize"/>
+<entry id="8389279" method="true" symbol="onStart"/>
+<entry field="true" id="22" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_isScanningOrConnected&gt;"/>
+<entry field="true" id="21" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_humValue&gt;"/>
+<entry field="true" id="20" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_fitTempField&gt;"/>
+<entry id="8389280" method="true" symbol="getInitialView"/>
+<entry id="8389281" method="true" symbol="onStop"/>
+<entry id="8389847" symbol="mesgType"/>
+<entry field="true" id="30" symbol="fit_hum_label"/>
+<entry id="8391341" symbol="characteristics"/>
+<entry id="6" object="true" symbol="DataFieldBleDelegate"/>
+<entry field="true" id="19" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_fitHumidityField&gt;"/>
+<entry id="27" method="true" symbol="triggerBlePollLoop"/>
+<entry field="true" id="12" symbol="&lt;globals/DataFieldBleDelegate/&lt;&gt;SERVICE_UUID&gt;"/>
+<entry id="8" object="true" symbol="InkbirdDataField"/>
+<entry id="8389125" method="true" symbol="onHide"/>
+<entry field="true" id="23" symbol="&lt;globals/InkbirdDataField/&lt;&gt;_secondsCounter&gt;"/>
+</symbolTable>
+<localVars>
+<entry arg="true" endPc="268435817" name="characteristic" stackId="1" startPc="268435731"/>
+<entry arg="true" endPc="268435817" name="status" stackId="2" startPc="268435731"/>
+<entry arg="true" endPc="268435817" name="value" stackId="3" startPc="268435731"/>
+<entry endPc="268435801" name="parsedData" stackId="4" startPc="268435753"/>
+<entry arg="true" endPc="268435943" name="device" stackId="1" startPc="268435818"/>
+<entry arg="true" endPc="268435943" name="state" stackId="2" startPc="268435818"/>
+<entry endPc="268435916" name="service" stackId="3" startPc="268435833"/>
+<entry endPc="268435913" name="characteristic" stackId="4" startPc="268435871"/>
+<entry arg="true" endPc="268435974" name="callback" stackId="1" startPc="268435944"/>
+<entry arg="true" endPc="268436109" name="scanResults" stackId="1" startPc="268435975"/>
+<entry endPc="268436108" name="res" stackId="2" startPc="268435999"/>
+<entry endPc="268436089" name="scanResult" stackId="3" startPc="268436017"/>
+<entry arg="true" endPc="268436372" name="bytes" stackId="1" startPc="268436110"/>
+<entry endPc="268436372" name="byteArray" stackId="2" startPc="268436122"/>
+<entry endPc="268436348" name="rawTempLE" stackId="3" startPc="268436181"/>
+<entry endPc="268436348" name="temp" stackId="4" startPc="268436181"/>
+<entry endPc="268436348" name="rawHumLE" stackId="5" startPc="268436181"/>
+<entry endPc="268436348" name="humidity" stackId="6" startPc="268436181"/>
+<entry endPc="268436365" name="e" stackId="7" startPc="268436355"/>
+<entry endPc="268436578" name="inkbirdProfile" stackId="1" startPc="268436377"/>
+<entry endPc="268436605" name="e" stackId="2" startPc="268436585"/>
+<entry arg="true" endPc="268436823" name="data" stackId="1" startPc="268436612"/>
+<entry arg="true" endPc="268436826" name="dc" stackId="1" startPc="268436824"/>
+<entry endPc="268436957" name="e" stackId="1" startPc="268436937"/>
+<entry arg="true" endPc="268437058" name="info" stackId="1" startPc="268436964"/>
+<entry endPc="268437172" name="e" stackId="1" startPc="268437153"/>
+<entry endPc="268437269" name="e" stackId="2" startPc="268437250"/>
+<entry endPc="268437351" name="e" stackId="1" startPc="268437341"/>
+<entry arg="true" endPc="268437663" name="dc" stackId="1" startPc="268437358"/>
+<entry endPc="268437662" name="bgColor" stackId="2" startPc="268437362"/>
+<entry endPc="268437662" name="fgColor" stackId="3" startPc="268437362"/>
+<entry endPc="268437662" name="width" stackId="4" startPc="268437362"/>
+<entry endPc="268437662" name="height" stackId="5" startPc="268437362"/>
+<entry endPc="268437662" name="centerX" stackId="6" startPc="268437362"/>
+<entry endPc="268437662" name="tempString" stackId="7" startPc="268437362"/>
+<entry endPc="268437662" name="humString" stackId="8" startPc="268437362"/>
+<entry endPc="268437662" name="dataString" stackId="9" startPc="268437362"/>
+</localVars>
+<deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B3888-00"/>
+<annotations>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="fit_hum_label"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="fit_hum_units"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="fit_label"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="fit_units"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+</annotations>
+<dataEntryOffsetMappings>
+<dataEntry label="globals" offset="63" parentId="" symbolId="globals" type="module"/>
+<dataEntry label="globals/INKBIRDApp" offset="142" parentId="globals" symbolId="INKBIRDApp" type="class"/>
+<dataEntry label="globals/DataFieldBleDelegate" offset="221" parentId="globals" symbolId="DataFieldBleDelegate" type="class"/>
+<dataEntry label="globals/InkbirdParser" offset="332" parentId="globals" symbolId="InkbirdParser" type="module"/>
+<dataEntry label="globals/InkbirdDataField" offset="371" parentId="globals" symbolId="InkbirdDataField" type="class"/>
+<dataEntry label="globals/Rez" offset="538" parentId="globals" symbolId="Rez" type="module"/>
+<dataEntry label="globals/Rez/Drawables" offset="585" parentId="Rez" symbolId="Drawables" type="module"/>
+<dataEntry label="globals/Rez/Strings" offset="624" parentId="Rez" symbolId="Strings" type="module"/>
+</dataEntryOffsetMappings>
+<functions>
+<functionEntry accessMode="public" endPc="268435478" name="&lt;init&gt;" parent="INKBIRDApp" startPc="268435460">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435553" name="&lt;init&gt;" parent="DataFieldBleDelegate" startPc="268435479">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="InkbirdParser">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435572" name="&lt;init&gt;" parent="InkbirdDataField" startPc="268435554">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435596" name="&lt;init&gt;" parent="Rez" startPc="268435573">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435599" name="onStart" parent="INKBIRDApp" startPc="268435597">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435654" name="getInitialView" parent="INKBIRDApp" startPc="268435600">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435675" name="initialize" parent="INKBIRDApp" startPc="268435655">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435678" name="onStop" parent="INKBIRDApp" startPc="268435676">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435730" name="disconnectCurrentDevice" parent="DataFieldBleDelegate" startPc="268435679">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435817" name="onCharacteristicRead" parent="DataFieldBleDelegate" startPc="268435731">
+<param id="characteristic"/>
+<param id="status"/>
+<param id="value"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435943" name="onConnectedStateChanged" parent="DataFieldBleDelegate" startPc="268435818">
+<param id="device"/>
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435974" name="initialize" parent="DataFieldBleDelegate" startPc="268435944">
+<param id="callback"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436109" name="onScanResults" parent="DataFieldBleDelegate" startPc="268435975">
+<param id="scanResults"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436372" name="parsePayload" parent="InkbirdParser" startPc="268436110">
+<param id="bytes"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="private" endPc="268436611" name="&lt;globals/InkbirdDataField/&lt;&gt;safeInitializeBle&gt;" parent="InkbirdDataField" startPc="268436373">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436823" name="onDataReceived" parent="InkbirdDataField" startPc="268436612">
+<param id="data"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436826" name="onLayout" parent="InkbirdDataField" startPc="268436824">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436963" name="triggerBlePollLoop" parent="InkbirdDataField" startPc="268436827">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437058" name="compute" parent="InkbirdDataField" startPc="268436964">
+<param id="info"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437275" name="initialize" parent="InkbirdDataField" startPc="268437059">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437357" name="onHide" parent="InkbirdDataField" startPc="268437276">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437663" name="onUpdate" parent="InkbirdDataField" startPc="268437358">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+<documentation/>
+</functionEntry>
+</functions>
+</debugInfo>

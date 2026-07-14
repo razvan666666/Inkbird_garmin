@@ -1,0 +1,1538 @@
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,9,27,39]; @symbol_type<0> = [ResourceId,9,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 12; @symbol_moduledef = [Strings,12,11,18]; ]
+    module Strings {
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [fit_units,13,27,36]; @symbol_type<0> = [ResourceId,13,40,50]; ]
+        var fit_units as ResourceId;
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [fit_hum_units,14,27,40]; @symbol_type<0> = [ResourceId,14,44,54]; ]
+        var fit_hum_units as ResourceId;
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; @symbol_vardef = [fit_label,15,27,36]; @symbol_type<0> = [ResourceId,15,40,50]; ]
+        var fit_label as ResourceId;
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 16; @position = 27; initialized = true; @symbol_vardef = [fit_hum_label,16,27,40]; @symbol_type<0> = [ResourceId,16,44,54]; ]
+        var fit_hum_label as ResourceId;
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 17; @position = 27; initialized = true; @symbol_vardef = [AppName,17,27,34]; @symbol_type<0> = [ResourceId,17,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 20; @symbol_moduledef = [Styles,20,11,17]; ]
+    module Styles {
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 20; ]
+        <init> {
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 21; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,21,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 21; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 22; @position = 18; @symbol_constdef = [exclude,22,18,25]; @symbol_type<0> = [Boolean,22,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 25; @symbol_moduledef = [system_size__menu_header,25,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 25; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 26; @position = 18; @symbol_constdef = [width,26,18,23]; @symbol_type<0> = [Number,26,27,33]; ]
+            const width as Number = 175;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 27; @position = 18; @symbol_constdef = [height,27,18,24]; @symbol_type<0> = [Number,27,28,34]; ]
+            const height as Number = 62;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 30; @symbol_moduledef = [system_loc__hint_button_left_bottom,30,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 30; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 31; @position = 18; @symbol_constdef = [exclude,31,18,25]; @symbol_type<0> = [Boolean,31,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 34; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,34,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 34; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 35; @position = 18; @symbol_constdef = [exclude,35,18,25]; @symbol_type<0> = [Boolean,35,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 38; @symbol_moduledef = [prompt_loc__body_no_title,38,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 38; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 39; @position = 18; @symbol_constdef = [x,39,18,19]; @symbol_type<0> = [Number,39,23,29]; ]
+            const x as Number = 5;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 40; @position = 18; @symbol_constdef = [y,40,18,19]; @symbol_type<0> = [Number,40,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 43; @symbol_moduledef = [system_icon_dark__about,43,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 43; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 44; @position = 18; @symbol_constdef = [filename,44,18,26]; @symbol_type<0> = [String,44,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 45; @position = 18; @symbol_constdef = [disableTransparency,45,18,37]; @symbol_type<0> = [Boolean,45,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 46; @position = 18; @symbol_constdef = [dithering,46,18,27]; @symbol_type<0> = [String,46,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 47; @position = 18; @symbol_constdef = [automaticPalette,47,18,34]; @symbol_type<0> = [Boolean,47,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 50; @symbol_moduledef = [system_icon_light__question,50,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 50; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 51; @position = 18; @symbol_constdef = [filename,51,18,26]; @symbol_type<0> = [String,51,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__question.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 52; @position = 18; @symbol_constdef = [disableTransparency,52,18,37]; @symbol_type<0> = [Boolean,52,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 53; @position = 18; @symbol_constdef = [dithering,53,18,27]; @symbol_type<0> = [String,53,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 54; @position = 18; @symbol_constdef = [automaticPalette,54,18,34]; @symbol_type<0> = [Boolean,54,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 57; @symbol_moduledef = [system_loc__hint_button_left_top,57,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 57; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 58; @position = 18; @symbol_constdef = [exclude,58,18,25]; @symbol_type<0> = [Boolean,58,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 61; @symbol_moduledef = [prompt_font__title,61,15,33]; ]
+        module prompt_font__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 61; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 62 18 ]
+                symbol [ Graphics %tmp.1 62 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_RIGHT %tmp.2 62 43 61 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_RIGHT;
+                symbol [ Graphics %tmp.3 62 62 70 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 62 71 91 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 63 18 ]
+                symbol [ Graphics %tmp.6 63 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.7 63 34 43 ];
+                %tmp.7 = getv %tmp.6 :FONT_TINY;
+                putv self :font %tmp.7;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 62; @position = 18; @symbol_constdef = [justification,62,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 63; @position = 18; @symbol_constdef = [font,63,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 66; @symbol_moduledef = [system_icon_dark__discard,66,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 66; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 67; @position = 18; @symbol_constdef = [filename,67,18,26]; @symbol_type<0> = [String,67,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 68; @position = 18; @symbol_constdef = [disableTransparency,68,18,37]; @symbol_type<0> = [Boolean,68,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 69; @position = 18; @symbol_constdef = [dithering,69,18,27]; @symbol_type<0> = [String,69,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 70; @position = 18; @symbol_constdef = [automaticPalette,70,18,34]; @symbol_type<0> = [Boolean,70,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 73; @symbol_moduledef = [system_size__menu_item,73,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 73; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 74; @position = 18; @symbol_constdef = [width,74,18,23]; @symbol_type<0> = [Number,74,27,33]; ]
+            const width as Number = 175;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 75; @position = 18; @symbol_constdef = [height,75,18,24]; @symbol_type<0> = [Number,75,28,34]; ]
+            const height as Number = 58;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 78; @symbol_moduledef = [system_color_dark__text,78,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 78; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 80 18 ]
+                symbol [ Graphics %tmp.8 80 31 39 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.9 80 40 57 ];
+                %tmp.9 = getv %tmp.8 :COLOR_TRANSPARENT;
+                putv self :background %tmp.9;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [color,79,18,23]; @symbol_type<0> = [Number,79,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 80; @position = 18; @symbol_constdef = [background,80,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 83; @symbol_moduledef = [system_icon_destructive__discard,83,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 83; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 84; @position = 18; @symbol_constdef = [filename,84,18,26]; @symbol_type<0> = [String,84,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 85; @position = 18; @symbol_constdef = [disableTransparency,85,18,37]; @symbol_type<0> = [Boolean,85,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 86; @position = 18; @symbol_constdef = [dithering,86,18,27]; @symbol_type<0> = [String,86,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 87; @position = 18; @symbol_constdef = [automaticPalette,87,18,34]; @symbol_type<0> = [Boolean,87,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 90; @symbol_moduledef = [system_icon_dark__hint_action_menu,90,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 90; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 91; @position = 18; @symbol_constdef = [filename,91,18,26]; @symbol_type<0> = [String,91,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 92; @position = 18; @symbol_constdef = [disableTransparency,92,18,37]; @symbol_type<0> = [Boolean,92,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 93; @position = 18; @symbol_constdef = [dithering,93,18,27]; @symbol_type<0> = [String,93,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 94; @position = 18; @symbol_constdef = [automaticPalette,94,18,34]; @symbol_type<0> = [Boolean,94,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 97; @symbol_moduledef = [prompt_size__title,97,15,33]; ]
+        module prompt_size__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 97; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 98; @position = 18; @symbol_constdef = [width,98,18,23]; @symbol_type<0> = [Number,98,27,33]; ]
+            const width as Number = 67;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 99; @position = 18; @symbol_constdef = [height,99,18,24]; @symbol_type<0> = [Number,99,28,34]; ]
+            const height as Number = 60;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 102; @symbol_moduledef = [confirmation_font__body,102,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 102; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 103 18 ]
+                symbol [ Graphics %tmp.10 103 34 42 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.11 103 43 62 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.11;
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 104 18 ]
+                symbol [ Graphics %tmp.12 104 25 33 ];
+                %tmp.12 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.13 104 34 44 ];
+                %tmp.13 = getv %tmp.12 :FONT_XTINY;
+                putv self :font %tmp.13;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 103; @position = 18; @symbol_constdef = [justification,103,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 104; @position = 18; @symbol_constdef = [font,104,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 107; @symbol_moduledef = [system_color_dark__background,107,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 107; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 108; @position = 18; @symbol_constdef = [color,108,18,23]; @symbol_type<0> = [Number,108,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 109; @position = 18; @symbol_constdef = [background,109,18,28]; @symbol_type<0> = [Number,109,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 112; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,112,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 112; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 113; @position = 18; @symbol_constdef = [exclude,113,18,25]; @symbol_type<0> = [Boolean,113,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 116; @symbol_moduledef = [system_size__launch_icon,116,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 116; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 117; @position = 18; @symbol_constdef = [scaleX,117,18,24]; @symbol_type<0> = [Number,117,28,34]; ]
+            const scaleX as Number = 62;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 118; @position = 18; @symbol_constdef = [scaleY,118,18,24]; @symbol_type<0> = [Number,118,28,34]; ]
+            const scaleY as Number = 62;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 119; @position = 18; @symbol_constdef = [scaleRelativeTo,119,18,33]; @symbol_type<0> = [String,119,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 122; @symbol_moduledef = [confirmation_input__confirm,122,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 122; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 123 18 ]
+                symbol [ WatchUi %tmp.14 123 27 34 ];
+                %tmp.14 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.15 123 35 44 ];
+                %tmp.15 = getv %tmp.14 :KEY_ENTER;
+                putv self :button %tmp.15;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 123; @position = 18; @symbol_constdef = [button,123,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 126; @symbol_moduledef = [prompt_font__body_with_title,126,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 126; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 127 18 ]
+                symbol [ Graphics %tmp.16 127 34 42 ];
+                %tmp.16 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.17 127 43 62 ];
+                %tmp.17 = getv %tmp.16 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.17;
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 128 18 ]
+                symbol [ Graphics %tmp.18 128 25 33 ];
+                %tmp.18 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.19 128 34 43 ];
+                %tmp.19 = getv %tmp.18 :FONT_TINY;
+                putv self :font %tmp.19;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 127; @position = 18; @symbol_constdef = [justification,127,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 128; @position = 18; @symbol_constdef = [font,128,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 131; @symbol_moduledef = [confirmation_loc__body,131,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 131; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 132; @position = 18; @symbol_constdef = [x,132,18,19]; @symbol_type<0> = [Number,132,23,29]; ]
+            const x as Number = 2;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 133; @position = 18; @symbol_constdef = [y,133,18,19]; @symbol_type<0> = [Number,133,23,29]; ]
+            const y as Number = 81;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 136; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,136,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 136; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 137; @position = 18; @symbol_constdef = [exclude,137,18,25]; @symbol_type<0> = [Boolean,137,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 140; @symbol_moduledef = [prompt_color_dark__background,140,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 140; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [background,141,18,28]; @symbol_type<0> = [Number,141,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 144; @symbol_moduledef = [system_icon_destructive__hint_action_menu,144,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 144; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 145; @position = 18; @symbol_constdef = [filename,145,18,26]; @symbol_type<0> = [String,145,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [disableTransparency,146,18,37]; @symbol_type<0> = [Boolean,146,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 147; @position = 18; @symbol_constdef = [dithering,147,18,27]; @symbol_type<0> = [String,147,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 148; @position = 18; @symbol_constdef = [automaticPalette,148,18,34]; @symbol_type<0> = [Boolean,148,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 151; @symbol_moduledef = [system_loc__hint_action_menu,151,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 151; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 152; @position = 18; @symbol_constdef = [x,152,18,19]; @symbol_type<0> = [Number,152,23,29]; ]
+            const x as Number = 166;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 153; @position = 18; @symbol_constdef = [y,153,18,19]; @symbol_type<0> = [Number,153,23,29]; ]
+            const y as Number = 31;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 154; @position = 18; @symbol_constdef = [horizontalJustification,154,18,41]; @symbol_type<0> = [String,154,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 155; @position = 18; @symbol_constdef = [verticalJustification,155,18,39]; @symbol_type<0> = [String,155,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 158; @symbol_moduledef = [confirmation_icon__hint_confirm,158,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 158; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 159; @position = 18; @symbol_constdef = [filename,159,18,26]; @symbol_type<0> = [String,159,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 160; @position = 18; @symbol_constdef = [disableTransparency,160,18,37]; @symbol_type<0> = [Boolean,160,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [dithering,161,18,27]; @symbol_type<0> = [String,161,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 162; @position = 18; @symbol_constdef = [automaticPalette,162,18,34]; @symbol_type<0> = [Boolean,162,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 165; @symbol_moduledef = [system_loc__hint_button_left_middle,165,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 165; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [exclude,166,18,25]; @symbol_type<0> = [Boolean,166,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 169; @symbol_moduledef = [prompt_size__body_no_title,169,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 169; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [width,170,18,23]; @symbol_type<0> = [Number,170,27,33]; ]
+            const width as Number = 166;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 171; @position = 18; @symbol_constdef = [height,171,18,24]; @symbol_type<0> = [Number,171,28,34]; ]
+            const height as Number = 99;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 174; @symbol_moduledef = [system_icon_light__hint_button_left_top,174,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 174; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 175; @position = 18; @symbol_constdef = [exclude,175,18,25]; @symbol_type<0> = [Boolean,175,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 178; @symbol_moduledef = [prompt_color_light__background,178,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 178; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 179; @position = 18; @symbol_constdef = [background,179,18,28]; @symbol_type<0> = [Number,179,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 182; @symbol_moduledef = [confirmation_input__delete,182,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 182; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 183 18 ]
+                symbol [ WatchUi %tmp.20 183 27 34 ];
+                %tmp.20 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.21 183 35 44 ];
+                %tmp.21 = getv %tmp.20 :KEY_ENTER;
+                putv self :button %tmp.21;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 183; @position = 18; @symbol_constdef = [button,183,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 186; @symbol_moduledef = [system_icon_dark__hint_button_left_top,186,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 186; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 187; @position = 18; @symbol_constdef = [exclude,187,18,25]; @symbol_type<0> = [Boolean,187,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 190; @symbol_moduledef = [system_input__action_menu,190,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 190; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 191 18 ]
+                symbol [ WatchUi %tmp.22 191 27 34 ];
+                %tmp.22 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.23 191 35 44 ];
+                %tmp.23 = getv %tmp.22 :KEY_ENTER;
+                putv self :button %tmp.23;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 191; @position = 18; @symbol_constdef = [button,191,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 194; @symbol_moduledef = [system_icon_light__save,194,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 194; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 195; @position = 18; @symbol_constdef = [filename,195,18,26]; @symbol_type<0> = [String,195,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__save.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 196; @position = 18; @symbol_constdef = [disableTransparency,196,18,37]; @symbol_type<0> = [Boolean,196,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 197; @position = 18; @symbol_constdef = [dithering,197,18,27]; @symbol_type<0> = [String,197,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 198; @position = 18; @symbol_constdef = [automaticPalette,198,18,34]; @symbol_type<0> = [Boolean,198,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 201; @symbol_moduledef = [prompt_color_light__body,201,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 201; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 203 18 ]
+                symbol [ Graphics %tmp.24 203 31 39 ];
+                %tmp.24 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.25 203 40 57 ];
+                %tmp.25 = getv %tmp.24 :COLOR_TRANSPARENT;
+                putv self :background %tmp.25;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 202; @position = 18; @symbol_constdef = [color,202,18,23]; @symbol_type<0> = [Number,202,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 203; @position = 18; @symbol_constdef = [background,203,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 206; @symbol_moduledef = [system_loc__subwindow,206,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 206; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 207; @position = 18; @symbol_constdef = [x,207,18,19]; @symbol_type<0> = [Number,207,23,29]; ]
+            const x as Number = 114;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 208; @position = 18; @symbol_constdef = [y,208,18,19]; @symbol_type<0> = [Number,208,23,29]; ]
+            const y as Number = 0;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 211; @symbol_moduledef = [system_icon_light__warning,211,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 211; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 212; @position = 18; @symbol_constdef = [filename,212,18,26]; @symbol_type<0> = [String,212,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__warning.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 213; @position = 18; @symbol_constdef = [disableTransparency,213,18,37]; @symbol_type<0> = [Boolean,213,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [dithering,214,18,27]; @symbol_type<0> = [String,214,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 215; @position = 18; @symbol_constdef = [automaticPalette,215,18,34]; @symbol_type<0> = [Boolean,215,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 218; @symbol_moduledef = [confirmation_color_light__body,218,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 218; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 220 18 ]
+                symbol [ Graphics %tmp.26 220 31 39 ];
+                %tmp.26 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.27 220 40 57 ];
+                %tmp.27 = getv %tmp.26 :COLOR_TRANSPARENT;
+                putv self :background %tmp.27;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [color,219,18,23]; @symbol_type<0> = [Number,219,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 220; @position = 18; @symbol_constdef = [background,220,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 223; @symbol_moduledef = [confirmation_icon_light__hint_keep,223,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 223; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 224; @position = 18; @symbol_constdef = [filename,224,18,26]; @symbol_type<0> = [String,224,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 225; @position = 18; @symbol_constdef = [disableTransparency,225,18,37]; @symbol_type<0> = [Boolean,225,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 226; @position = 18; @symbol_constdef = [dithering,226,18,27]; @symbol_type<0> = [String,226,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 227; @position = 18; @symbol_constdef = [automaticPalette,227,18,34]; @symbol_type<0> = [Boolean,227,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 230; @symbol_moduledef = [activity_color_light__background,230,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 230; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 231; @position = 18; @symbol_constdef = [color,231,18,23]; @symbol_type<0> = [Number,231,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [background,232,18,28]; @symbol_type<0> = [Number,232,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 235; @symbol_moduledef = [system_icon_positive__hint_button_right_top,235,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 235; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 236; @position = 18; @symbol_constdef = [filename,236,18,26]; @symbol_type<0> = [String,236,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [disableTransparency,237,18,37]; @symbol_type<0> = [Boolean,237,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [dithering,238,18,27]; @symbol_type<0> = [String,238,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 239; @position = 18; @symbol_constdef = [automaticPalette,239,18,34]; @symbol_type<0> = [Boolean,239,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 242; @symbol_moduledef = [system_size__screen,242,15,34]; ]
+        module system_size__screen {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 242; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [width,243,18,23]; @symbol_type<0> = [Number,243,27,33]; ]
+            const width as Number = 176;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 244; @position = 18; @symbol_constdef = [height,244,18,24]; @symbol_type<0> = [Number,244,28,34]; ]
+            const height as Number = 176;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 247; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,247,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 247; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 248; @position = 18; @symbol_constdef = [exclude,248,18,25]; @symbol_type<0> = [Boolean,248,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 251; @symbol_moduledef = [system_color_light__background,251,15,45]; ]
+        module system_color_light__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 251; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [color,252,18,23]; @symbol_type<0> = [Number,252,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 253; @position = 18; @symbol_constdef = [background,253,18,28]; @symbol_type<0> = [Number,253,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 256; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,256,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 256; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 257; @position = 18; @symbol_constdef = [filename,257,18,26]; @symbol_type<0> = [String,257,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 258; @position = 18; @symbol_constdef = [disableTransparency,258,18,37]; @symbol_type<0> = [Boolean,258,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 259; @position = 18; @symbol_constdef = [dithering,259,18,27]; @symbol_type<0> = [String,259,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [automaticPalette,260,18,34]; @symbol_type<0> = [Boolean,260,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 263; @symbol_moduledef = [confirmation_loc__hint_confirm,263,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 263; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 264; @position = 18; @symbol_constdef = [x,264,18,19]; @symbol_type<0> = [Number,264,23,29]; ]
+            const x as Number = 113;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [y,265,18,19]; @symbol_type<0> = [Number,265,23,29]; ]
+            const y as Number = 1;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 268; @symbol_moduledef = [activity_color_dark__text,268,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 268; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 270 18 ]
+                symbol [ Graphics %tmp.28 270 31 39 ];
+                %tmp.28 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.29 270 40 57 ];
+                %tmp.29 = getv %tmp.28 :COLOR_TRANSPARENT;
+                putv self :background %tmp.29;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 269; @position = 18; @symbol_constdef = [color,269,18,23]; @symbol_type<0> = [Number,269,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 270; @position = 18; @symbol_constdef = [background,270,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 273; @symbol_moduledef = [confirmation_input__keep,273,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 273; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 274 18 ]
+                symbol [ WatchUi %tmp.30 274 27 34 ];
+                %tmp.30 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.31 274 35 43 ];
+                %tmp.31 = getv %tmp.30 :KEY_DOWN;
+                putv self :button %tmp.31;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 274; @position = 18; @symbol_constdef = [button,274,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 277; @symbol_moduledef = [prompt_loc__body_with_title,277,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 277; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [x,278,18,19]; @symbol_type<0> = [Number,278,23,29]; ]
+            const x as Number = 5;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 279; @position = 18; @symbol_constdef = [y,279,18,19]; @symbol_type<0> = [Number,279,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 282; @symbol_moduledef = [system_icon_dark__search,282,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 282; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [filename,283,18,26]; @symbol_type<0> = [String,283,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 284; @position = 18; @symbol_constdef = [disableTransparency,284,18,37]; @symbol_type<0> = [Boolean,284,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 285; @position = 18; @symbol_constdef = [dithering,285,18,27]; @symbol_type<0> = [String,285,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 286; @position = 18; @symbol_constdef = [automaticPalette,286,18,34]; @symbol_type<0> = [Boolean,286,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 289; @symbol_moduledef = [activity_color_light__text,289,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 289; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 291 18 ]
+                symbol [ Graphics %tmp.32 291 31 39 ];
+                %tmp.32 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.33 291 40 57 ];
+                %tmp.33 = getv %tmp.32 :COLOR_TRANSPARENT;
+                putv self :background %tmp.33;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 290; @position = 18; @symbol_constdef = [color,290,18,23]; @symbol_type<0> = [Number,290,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 291; @position = 18; @symbol_constdef = [background,291,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 294; @symbol_moduledef = [confirmation_icon__hint_keep,294,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 294; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 295; @position = 18; @symbol_constdef = [filename,295,18,26]; @symbol_type<0> = [String,295,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 296; @position = 18; @symbol_constdef = [disableTransparency,296,18,37]; @symbol_type<0> = [Boolean,296,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 297; @position = 18; @symbol_constdef = [dithering,297,18,27]; @symbol_type<0> = [String,297,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 298; @position = 18; @symbol_constdef = [automaticPalette,298,18,34]; @symbol_type<0> = [Boolean,298,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 301; @symbol_moduledef = [system_icon_dark__save,301,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 301; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 302; @position = 18; @symbol_constdef = [filename,302,18,26]; @symbol_type<0> = [String,302,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 303; @position = 18; @symbol_constdef = [disableTransparency,303,18,37]; @symbol_type<0> = [Boolean,303,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [dithering,304,18,27]; @symbol_type<0> = [String,304,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [automaticPalette,305,18,34]; @symbol_type<0> = [Boolean,305,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 308; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,308,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 308; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 309; @position = 18; @symbol_constdef = [exclude,309,18,25]; @symbol_type<0> = [Boolean,309,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 312; @symbol_moduledef = [system_icon_light__search,312,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 312; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [filename,313,18,26]; @symbol_type<0> = [String,313,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__search.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [disableTransparency,314,18,37]; @symbol_type<0> = [Boolean,314,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 315; @position = 18; @symbol_constdef = [dithering,315,18,27]; @symbol_type<0> = [String,315,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 316; @position = 18; @symbol_constdef = [automaticPalette,316,18,34]; @symbol_type<0> = [Boolean,316,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 319; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,319,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 319; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [exclude,320,18,25]; @symbol_type<0> = [Boolean,320,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 323; @symbol_moduledef = [system_icon_positive__hint_button_left_top,323,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 323; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [exclude,324,18,25]; @symbol_type<0> = [Boolean,324,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 327; @symbol_moduledef = [system_loc__hint_button_right_bottom,327,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 327; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 328; @position = 18; @symbol_constdef = [exclude,328,18,25]; @symbol_type<0> = [Boolean,328,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 331; @symbol_moduledef = [confirmation_icon_dark__hint_reject,331,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 331; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 332; @position = 18; @symbol_constdef = [filename,332,18,26]; @symbol_type<0> = [String,332,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 333; @position = 18; @symbol_constdef = [disableTransparency,333,18,37]; @symbol_type<0> = [Boolean,333,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 334; @position = 18; @symbol_constdef = [dithering,334,18,27]; @symbol_type<0> = [String,334,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [automaticPalette,335,18,34]; @symbol_type<0> = [Boolean,335,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 338; @symbol_moduledef = [confirmation_color_dark__body,338,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 338; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 340 18 ]
+                symbol [ Graphics %tmp.34 340 31 39 ];
+                %tmp.34 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.35 340 40 57 ];
+                %tmp.35 = getv %tmp.34 :COLOR_TRANSPARENT;
+                putv self :background %tmp.35;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [color,339,18,23]; @symbol_type<0> = [Number,339,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [background,340,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 343; @symbol_moduledef = [confirmation_icon_light__hint_confirm,343,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 343; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [filename,344,18,26]; @symbol_type<0> = [String,344,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [disableTransparency,345,18,37]; @symbol_type<0> = [Boolean,345,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 346; @position = 18; @symbol_constdef = [dithering,346,18,27]; @symbol_type<0> = [String,346,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 347; @position = 18; @symbol_constdef = [automaticPalette,347,18,34]; @symbol_type<0> = [Boolean,347,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 350; @symbol_moduledef = [prompt_color_dark__title,350,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 350; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 352 18 ]
+                symbol [ Graphics %tmp.36 352 31 39 ];
+                %tmp.36 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.37 352 40 57 ];
+                %tmp.37 = getv %tmp.36 :COLOR_TRANSPARENT;
+                putv self :background %tmp.37;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 351; @position = 18; @symbol_constdef = [color,351,18,23]; @symbol_type<0> = [Number,351,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 352; @position = 18; @symbol_constdef = [background,352,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 355; @symbol_moduledef = [system_icon_destructive__cancel,355,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 355; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 356; @position = 18; @symbol_constdef = [filename,356,18,26]; @symbol_type<0> = [String,356,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 357; @position = 18; @symbol_constdef = [disableTransparency,357,18,37]; @symbol_type<0> = [Boolean,357,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 358; @position = 18; @symbol_constdef = [dithering,358,18,27]; @symbol_type<0> = [String,358,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 359; @position = 18; @symbol_constdef = [automaticPalette,359,18,34]; @symbol_type<0> = [Boolean,359,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 362; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,362,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 362; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 363; @position = 18; @symbol_constdef = [exclude,363,18,25]; @symbol_type<0> = [Boolean,363,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 366; @symbol_moduledef = [prompt_loc__title,366,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 366; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 367; @position = 18; @symbol_constdef = [x,367,18,19]; @symbol_type<0> = [Number,367,23,29]; ]
+            const x as Number = 25;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 368; @position = 18; @symbol_constdef = [y,368,18,19]; @symbol_type<0> = [Number,368,23,29]; ]
+            const y as Number = 9;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 371; @symbol_moduledef = [confirmation_font_enhanced_readability__body,371,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 371; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 372; @position = 18; @symbol_constdef = [exclude,372,18,25]; @symbol_type<0> = [Boolean,372,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 375; @symbol_moduledef = [prompt_color_light__title,375,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 375; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 377 18 ]
+                symbol [ Graphics %tmp.38 377 31 39 ];
+                %tmp.38 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.39 377 40 57 ];
+                %tmp.39 = getv %tmp.38 :COLOR_TRANSPARENT;
+                putv self :background %tmp.39;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 376; @position = 18; @symbol_constdef = [color,376,18,23]; @symbol_type<0> = [Number,376,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 377; @position = 18; @symbol_constdef = [background,377,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 380; @symbol_moduledef = [system_icon_dark__hint_button_right_top,380,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 380; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 381; @position = 18; @symbol_constdef = [filename,381,18,26]; @symbol_type<0> = [String,381,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 382; @position = 18; @symbol_constdef = [disableTransparency,382,18,37]; @symbol_type<0> = [Boolean,382,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [dithering,383,18,27]; @symbol_type<0> = [String,383,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [automaticPalette,384,18,34]; @symbol_type<0> = [Boolean,384,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 387; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,387,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [exclude,388,18,25]; @symbol_type<0> = [Boolean,388,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 391; @symbol_moduledef = [confirmation_icon_dark__hint_keep,391,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 391; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 392; @position = 18; @symbol_constdef = [filename,392,18,26]; @symbol_type<0> = [String,392,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 393; @position = 18; @symbol_constdef = [disableTransparency,393,18,37]; @symbol_type<0> = [Boolean,393,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 394; @position = 18; @symbol_constdef = [dithering,394,18,27]; @symbol_type<0> = [String,394,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 395; @position = 18; @symbol_constdef = [automaticPalette,395,18,34]; @symbol_type<0> = [Boolean,395,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 398; @symbol_moduledef = [system_icon_light__cancel,398,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 398; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 399; @position = 18; @symbol_constdef = [filename,399,18,26]; @symbol_type<0> = [String,399,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__cancel.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 400; @position = 18; @symbol_constdef = [disableTransparency,400,18,37]; @symbol_type<0> = [Boolean,400,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 401; @position = 18; @symbol_constdef = [dithering,401,18,27]; @symbol_type<0> = [String,401,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 402; @position = 18; @symbol_constdef = [automaticPalette,402,18,34]; @symbol_type<0> = [Boolean,402,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 405; @symbol_moduledef = [confirmation_icon_light__hint_reject,405,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 405; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 406; @position = 18; @symbol_constdef = [filename,406,18,26]; @symbol_type<0> = [String,406,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 407; @position = 18; @symbol_constdef = [disableTransparency,407,18,37]; @symbol_type<0> = [Boolean,407,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 408; @position = 18; @symbol_constdef = [dithering,408,18,27]; @symbol_type<0> = [String,408,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [automaticPalette,409,18,34]; @symbol_type<0> = [Boolean,409,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 412; @symbol_moduledef = [system_icon_light__about,412,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 412; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 413; @position = 18; @symbol_constdef = [filename,413,18,26]; @symbol_type<0> = [String,413,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__about.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 414; @position = 18; @symbol_constdef = [disableTransparency,414,18,37]; @symbol_type<0> = [Boolean,414,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 415; @position = 18; @symbol_constdef = [dithering,415,18,27]; @symbol_type<0> = [String,415,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 416; @position = 18; @symbol_constdef = [automaticPalette,416,18,34]; @symbol_type<0> = [Boolean,416,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 419; @symbol_moduledef = [system_size__toast_icon,419,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 419; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 420; @position = 18; @symbol_constdef = [width,420,18,23]; @symbol_type<0> = [Number,420,27,33]; ]
+            const width as Number = 40;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 421; @position = 18; @symbol_constdef = [scaleRelativeTo,421,18,33]; @symbol_type<0> = [String,421,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 424; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,424,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 424; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 425; @position = 18; @symbol_constdef = [exclude,425,18,25]; @symbol_type<0> = [Boolean,425,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 428; @symbol_moduledef = [confirmation_icon__hint_reject,428,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 428; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 429; @position = 18; @symbol_constdef = [filename,429,18,26]; @symbol_type<0> = [String,429,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [disableTransparency,430,18,37]; @symbol_type<0> = [Boolean,430,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 431; @position = 18; @symbol_constdef = [dithering,431,18,27]; @symbol_type<0> = [String,431,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 432; @position = 18; @symbol_constdef = [automaticPalette,432,18,34]; @symbol_type<0> = [Boolean,432,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 435; @symbol_moduledef = [system_icon_light__hint_action_menu,435,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 435; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 436; @position = 18; @symbol_constdef = [filename,436,18,26]; @symbol_type<0> = [String,436,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [disableTransparency,437,18,37]; @symbol_type<0> = [Boolean,437,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 438; @position = 18; @symbol_constdef = [dithering,438,18,27]; @symbol_type<0> = [String,438,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 439; @position = 18; @symbol_constdef = [automaticPalette,439,18,34]; @symbol_type<0> = [Boolean,439,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 442; @symbol_moduledef = [system_icon_light__hint_button_right_middle,442,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 442; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 443; @position = 18; @symbol_constdef = [exclude,443,18,25]; @symbol_type<0> = [Boolean,443,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 446; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,446,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 446; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 447; @position = 18; @symbol_constdef = [exclude,447,18,25]; @symbol_type<0> = [Boolean,447,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 450; @symbol_moduledef = [confirmation_loc__hint_reject,450,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 450; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 451; @position = 18; @symbol_constdef = [x,451,18,19]; @symbol_type<0> = [Number,451,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 452; @position = 18; @symbol_constdef = [y,452,18,19]; @symbol_type<0> = [Number,452,23,29]; ]
+            const y as Number = 138;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 455; @symbol_moduledef = [confirmation_icon_dark__hint_delete,455,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 455; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 456; @position = 18; @symbol_constdef = [filename,456,18,26]; @symbol_type<0> = [String,456,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 457; @position = 18; @symbol_constdef = [disableTransparency,457,18,37]; @symbol_type<0> = [Boolean,457,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 458; @position = 18; @symbol_constdef = [dithering,458,18,27]; @symbol_type<0> = [String,458,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [automaticPalette,459,18,34]; @symbol_type<0> = [Boolean,459,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 462; @symbol_moduledef = [activity_color_dark__background,462,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 462; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [color,463,18,23]; @symbol_type<0> = [Number,463,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 464; @position = 18; @symbol_constdef = [background,464,18,28]; @symbol_type<0> = [Number,464,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 467; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,467,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 467; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 468; @position = 18; @symbol_constdef = [exclude,468,18,25]; @symbol_type<0> = [Boolean,468,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 471; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,471,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 471; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 472; @position = 18; @symbol_constdef = [exclude,472,18,25]; @symbol_type<0> = [Boolean,472,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 475; @symbol_moduledef = [system_size__menu_icon,475,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 475; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 476; @position = 18; @symbol_constdef = [scaleX,476,18,24]; @symbol_type<0> = [Number,476,28,34]; ]
+            const scaleX as Number = 38;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 477; @position = 18; @symbol_constdef = [scaleY,477,18,24]; @symbol_type<0> = [Number,477,28,34]; ]
+            const scaleY as Number = 38;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 478; @position = 18; @symbol_constdef = [scaleRelativeTo,478,18,33]; @symbol_type<0> = [String,478,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 481; @symbol_moduledef = [system_icon_destructive__warning,481,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 481; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 482; @position = 18; @symbol_constdef = [filename,482,18,26]; @symbol_type<0> = [String,482,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 483; @position = 18; @symbol_constdef = [disableTransparency,483,18,37]; @symbol_type<0> = [Boolean,483,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [dithering,484,18,27]; @symbol_type<0> = [String,484,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 485; @position = 18; @symbol_constdef = [automaticPalette,485,18,34]; @symbol_type<0> = [Boolean,485,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 488; @symbol_moduledef = [system_loc__hint_button_right_middle,488,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 488; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [exclude,489,18,25]; @symbol_type<0> = [Boolean,489,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 492; @symbol_moduledef = [system_icon_dark__cancel,492,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 492; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 493; @position = 18; @symbol_constdef = [filename,493,18,26]; @symbol_type<0> = [String,493,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 494; @position = 18; @symbol_constdef = [disableTransparency,494,18,37]; @symbol_type<0> = [Boolean,494,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 495; @position = 18; @symbol_constdef = [dithering,495,18,27]; @symbol_type<0> = [String,495,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 496; @position = 18; @symbol_constdef = [automaticPalette,496,18,34]; @symbol_type<0> = [Boolean,496,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 499; @symbol_moduledef = [prompt_size__body_with_title,499,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 499; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 500; @position = 18; @symbol_constdef = [width,500,18,23]; @symbol_type<0> = [Number,500,27,33]; ]
+            const width as Number = 166;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 501; @position = 18; @symbol_constdef = [height,501,18,24]; @symbol_type<0> = [Number,501,28,34]; ]
+            const height as Number = 99;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 504; @symbol_moduledef = [system_loc__hint_button_right_top,504,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 504; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 505; @position = 18; @symbol_constdef = [x,505,18,19]; @symbol_type<0> = [Number,505,23,29]; ]
+            const x as Number = 166;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 506; @position = 18; @symbol_constdef = [y,506,18,19]; @symbol_type<0> = [Number,506,23,29]; ]
+            const y as Number = 31;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 507; @position = 18; @symbol_constdef = [horizontalJustification,507,18,41]; @symbol_type<0> = [String,507,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 508; @position = 18; @symbol_constdef = [verticalJustification,508,18,39]; @symbol_type<0> = [String,508,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 511; @symbol_moduledef = [system_color_light__text,511,15,39]; ]
+        module system_color_light__text {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 511; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 513 18 ]
+                symbol [ Graphics %tmp.40 513 31 39 ];
+                %tmp.40 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.41 513 40 57 ];
+                %tmp.41 = getv %tmp.40 :COLOR_TRANSPARENT;
+                putv self :background %tmp.41;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 512; @position = 18; @symbol_constdef = [color,512,18,23]; @symbol_type<0> = [Number,512,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 513; @position = 18; @symbol_constdef = [background,513,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 516; @symbol_moduledef = [system_icon_light__check,516,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 516; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 517; @position = 18; @symbol_constdef = [filename,517,18,26]; @symbol_type<0> = [String,517,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__check.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 518; @position = 18; @symbol_constdef = [disableTransparency,518,18,37]; @symbol_type<0> = [Boolean,518,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 519; @position = 18; @symbol_constdef = [dithering,519,18,27]; @symbol_type<0> = [String,519,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [automaticPalette,520,18,34]; @symbol_type<0> = [Boolean,520,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 523; @symbol_moduledef = [confirmation_input__reject,523,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 523; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 524 18 ]
+                symbol [ WatchUi %tmp.42 524 27 34 ];
+                %tmp.42 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.43 524 35 43 ];
+                %tmp.43 = getv %tmp.42 :KEY_DOWN;
+                putv self :button %tmp.43;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 524; @position = 18; @symbol_constdef = [button,524,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 527; @symbol_moduledef = [system_icon_light__revert,527,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 527; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 528; @position = 18; @symbol_constdef = [filename,528,18,26]; @symbol_type<0> = [String,528,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__revert.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [disableTransparency,529,18,37]; @symbol_type<0> = [Boolean,529,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [dithering,530,18,27]; @symbol_type<0> = [String,530,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 531; @position = 18; @symbol_constdef = [automaticPalette,531,18,34]; @symbol_type<0> = [Boolean,531,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 534; @symbol_moduledef = [system_size__subwindow,534,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 534; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [width,535,18,23]; @symbol_type<0> = [Number,535,27,33]; ]
+            const width as Number = 62;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [height,536,18,24]; @symbol_type<0> = [Number,536,28,34]; ]
+            const height as Number = 62;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 539; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,539,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 539; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [exclude,540,18,25]; @symbol_type<0> = [Boolean,540,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 543; @symbol_moduledef = [system_icon_dark__check,543,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 544; @position = 18; @symbol_constdef = [filename,544,18,26]; @symbol_type<0> = [String,544,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 545; @position = 18; @symbol_constdef = [disableTransparency,545,18,37]; @symbol_type<0> = [Boolean,545,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [dithering,546,18,27]; @symbol_type<0> = [String,546,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [automaticPalette,547,18,34]; @symbol_type<0> = [Boolean,547,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 550; @symbol_moduledef = [confirmation_loc__hint_keep,550,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [x,551,18,19]; @symbol_type<0> = [Number,551,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [y,552,18,19]; @symbol_type<0> = [Number,552,23,29]; ]
+            const y as Number = 138;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 555; @symbol_moduledef = [confirmation_loc__hint_delete,555,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 555; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [verticallJustification,556,18,40]; @symbol_type<0> = [String,556,44,50]; ]
+            const verticallJustification as String = "center";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 557; @position = 18; @symbol_constdef = [x,557,18,19]; @symbol_type<0> = [Number,557,23,29]; ]
+            const x as Number = 146;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 558; @position = 18; @symbol_constdef = [y,558,18,19]; @symbol_type<0> = [Number,558,23,29]; ]
+            const y as Number = 15;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 559; @position = 18; @symbol_constdef = [horizontalJustification,559,18,41]; @symbol_type<0> = [String,559,45,51]; ]
+            const horizontalJustification as String = "center";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 562; @symbol_moduledef = [system_icon_positive__hint_action_menu,562,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 562; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 563; @position = 18; @symbol_constdef = [filename,563,18,26]; @symbol_type<0> = [String,563,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 564; @position = 18; @symbol_constdef = [disableTransparency,564,18,37]; @symbol_type<0> = [Boolean,564,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 565; @position = 18; @symbol_constdef = [dithering,565,18,27]; @symbol_type<0> = [String,565,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [automaticPalette,566,18,34]; @symbol_type<0> = [Boolean,566,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 569; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,569,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 569; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [exclude,570,18,25]; @symbol_type<0> = [Boolean,570,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 573; @symbol_moduledef = [system_icon_light__hint_button_left_middle,573,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 573; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 574; @position = 18; @symbol_constdef = [exclude,574,18,25]; @symbol_type<0> = [Boolean,574,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 577; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,577,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 577; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [exclude,578,18,25]; @symbol_type<0> = [Boolean,578,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 581; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,581,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 581; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [exclude,582,18,25]; @symbol_type<0> = [Boolean,582,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 585; @symbol_moduledef = [system_icon_dark__revert,585,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 585; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 586; @position = 18; @symbol_constdef = [filename,586,18,26]; @symbol_type<0> = [String,586,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 587; @position = 18; @symbol_constdef = [disableTransparency,587,18,37]; @symbol_type<0> = [Boolean,587,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [dithering,588,18,27]; @symbol_type<0> = [String,588,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [automaticPalette,589,18,34]; @symbol_type<0> = [Boolean,589,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 592; @symbol_moduledef = [confirmation_icon_light__hint_delete,592,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 592; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 593; @position = 18; @symbol_constdef = [filename,593,18,26]; @symbol_type<0> = [String,593,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [disableTransparency,594,18,37]; @symbol_type<0> = [Boolean,594,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [dithering,595,18,27]; @symbol_type<0> = [String,595,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 596; @position = 18; @symbol_constdef = [automaticPalette,596,18,34]; @symbol_type<0> = [Boolean,596,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 599; @symbol_moduledef = [system_icon_dark__question,599,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 599; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 600; @position = 18; @symbol_constdef = [filename,600,18,26]; @symbol_type<0> = [String,600,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 601; @position = 18; @symbol_constdef = [disableTransparency,601,18,37]; @symbol_type<0> = [Boolean,601,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [dithering,602,18,27]; @symbol_type<0> = [String,602,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [automaticPalette,603,18,34]; @symbol_type<0> = [Boolean,603,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 606; @symbol_moduledef = [system_icon_light__discard,606,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 606; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 607; @position = 18; @symbol_constdef = [filename,607,18,26]; @symbol_type<0> = [String,607,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__discard.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 608; @position = 18; @symbol_constdef = [disableTransparency,608,18,37]; @symbol_type<0> = [Boolean,608,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [dithering,609,18,27]; @symbol_type<0> = [String,609,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [automaticPalette,610,18,34]; @symbol_type<0> = [Boolean,610,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 613; @symbol_moduledef = [device_info,613,15,26]; ]
+        module device_info {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 613; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 615 18 ]
+                symbol [ Toybox %tmp.45 615 32 38 ];
+                %tmp.45 = getv ? :Toybox;
+                symbol [ System %tmp.46 615 39 45 ];
+                %tmp.46 = getv %tmp.45 :System;
+                symbol [ SCREEN_SHAPE_SEMI_OCTAGON %tmp.47 615 46 71 ];
+                %tmp.47 = getv %tmp.46 :SCREEN_SHAPE_SEMI_OCTAGON;
+                putv self :screenShape %tmp.47;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 614; @position = 18; @symbol_constdef = [screenWidth,614,18,29]; @symbol_type<0> = [Number,614,33,39]; ]
+            const screenWidth as Number = 176;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 615; @position = 18; @symbol_constdef = [screenShape,615,18,29]; ]
+            const screenShape;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [hasNightMode,616,18,30]; @symbol_type<0> = [Boolean,616,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 617; @position = 18; @symbol_constdef = [hasGpu,617,18,24]; @symbol_type<0> = [Boolean,617,28,35]; ]
+            const hasGpu as Boolean = false;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 618; @position = 18; @symbol_constdef = [screenHeight,618,18,30]; @symbol_type<0> = [Number,618,34,40]; ]
+            const screenHeight as Number = 176;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 619; @position = 18; @symbol_constdef = [hasTouchScreen,619,18,32]; @symbol_type<0> = [Boolean,619,36,43]; ]
+            const hasTouchScreen as Boolean = false;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 620; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,620,18,44]; @symbol_type<0> = [Boolean,620,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 623; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,623,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 623; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [filename,624,18,26]; @symbol_type<0> = [String,624,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [disableTransparency,625,18,37]; @symbol_type<0> = [Boolean,625,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [dithering,626,18,27]; @symbol_type<0> = [String,626,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 627; @position = 18; @symbol_constdef = [automaticPalette,627,18,34]; @symbol_type<0> = [Boolean,627,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 630; @symbol_moduledef = [prompt_font__body_no_title,630,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 630; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 631 18 ]
+                symbol [ Graphics %tmp.48 631 34 42 ];
+                %tmp.48 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.49 631 43 62 ];
+                %tmp.49 = getv %tmp.48 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.49;
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 632 18 ]
+                symbol [ Graphics %tmp.50 632 25 33 ];
+                %tmp.50 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.51 632 34 43 ];
+                %tmp.51 = getv %tmp.50 :FONT_TINY;
+                putv self :font %tmp.51;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 631; @position = 18; @symbol_constdef = [justification,631,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 632; @position = 18; @symbol_constdef = [font,632,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 635; @symbol_moduledef = [prompt_size__title_icon,635,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 635; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 636; @position = 18; @symbol_constdef = [scaleX,636,18,24]; @symbol_type<0> = [Number,636,28,34]; ]
+            const scaleX as Number = 38;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 637; @position = 18; @symbol_constdef = [scaleY,637,18,24]; @symbol_type<0> = [Number,637,28,34]; ]
+            const scaleY as Number = 38;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 638; @position = 18; @symbol_constdef = [scaleRelativeTo,638,18,33]; @symbol_type<0> = [String,638,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 641; @symbol_moduledef = [system_icon_dark__warning,641,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 641; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 642; @position = 18; @symbol_constdef = [filename,642,18,26]; @symbol_type<0> = [String,642,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 643; @position = 18; @symbol_constdef = [disableTransparency,643,18,37]; @symbol_type<0> = [Boolean,643,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 644; @position = 18; @symbol_constdef = [dithering,644,18,27]; @symbol_type<0> = [String,644,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 645; @position = 18; @symbol_constdef = [automaticPalette,645,18,34]; @symbol_type<0> = [Boolean,645,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 648; @symbol_moduledef = [prompt_loc__title_icon,648,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 648; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 649; @position = 18; @symbol_constdef = [x,649,18,19]; @symbol_type<0> = [Number,649,23,29]; ]
+            const x as Number = 145;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 650; @position = 18; @symbol_constdef = [y,650,18,19]; @symbol_type<0> = [Number,650,23,29]; ]
+            const y as Number = 31;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [horizontalJustification,651,18,41]; @symbol_type<0> = [String,651,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [verticalJustification,652,18,39]; @symbol_type<0> = [String,652,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 655; @symbol_moduledef = [prompt_font_enhanced_readability__title,655,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 655; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 656; @position = 18; @symbol_constdef = [exclude,656,18,25]; @symbol_type<0> = [Boolean,656,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 659; @symbol_moduledef = [prompt_color_dark__body,659,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 659; ]
+            <init> {
+[ "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen" 661 18 ]
+                symbol [ Graphics %tmp.52 661 31 39 ];
+                %tmp.52 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.53 661 40 57 ];
+                %tmp.53 = getv %tmp.52 :COLOR_TRANSPARENT;
+                putv self :background %tmp.53;
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 660; @position = 18; @symbol_constdef = [color,660,18,23]; @symbol_type<0> = [Number,660,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 661; @position = 18; @symbol_constdef = [background,661,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 664; @symbol_moduledef = [confirmation_icon__hint_delete,664,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 664; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 665; @position = 18; @symbol_constdef = [filename,665,18,26]; @symbol_type<0> = [String,665,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 666; @position = 18; @symbol_constdef = [disableTransparency,666,18,37]; @symbol_type<0> = [Boolean,666,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 667; @position = 18; @symbol_constdef = [dithering,667,18,27]; @symbol_type<0> = [String,667,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 668; @position = 18; @symbol_constdef = [automaticPalette,668,18,34]; @symbol_type<0> = [Boolean,668,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 671; @symbol_moduledef = [system_icon_light__hint_button_right_top,671,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 671; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 672; @position = 18; @symbol_constdef = [filename,672,18,26]; @symbol_type<0> = [String,672,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 673; @position = 18; @symbol_constdef = [disableTransparency,673,18,37]; @symbol_type<0> = [Boolean,673,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 674; @position = 18; @symbol_constdef = [dithering,674,18,27]; @symbol_type<0> = [String,674,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 675; @position = 18; @symbol_constdef = [automaticPalette,675,18,34]; @symbol_type<0> = [Boolean,675,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 678; @symbol_moduledef = [confirmation_size__body,678,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 678; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 679; @position = 18; @symbol_constdef = [width,679,18,23]; @symbol_type<0> = [Number,679,27,33]; ]
+            const width as Number = 173;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 680; @position = 18; @symbol_constdef = [height,680,18,24]; @symbol_type<0> = [Number,680,28,34]; ]
+            const height as Number = 63;
+        }
+        [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 683; @symbol_moduledef = [system_icon_positive__check,683,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 683; ]
+            <init> {
+            }
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 684; @position = 18; @symbol_constdef = [filename,684,18,26]; @symbol_type<0> = [String,684,30,36]; ]
+            const filename as String = "C:\\Users\\razva\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\instinct2\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 685; @position = 18; @symbol_constdef = [disableTransparency,685,18,37]; @symbol_type<0> = [Boolean,685,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 686; @position = 18; @symbol_constdef = [dithering,686,18,27]; @symbol_type<0> = [String,686,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 687; @position = 18; @symbol_constdef = [automaticPalette,687,18,34]; @symbol_type<0> = [Boolean,687,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+    }
+}
+[ @file = "c:\Users\razva\Desktop\INKBIRD\INKBIRD\bin\gen\006-B3888-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}

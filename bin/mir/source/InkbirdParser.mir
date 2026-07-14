@@ -1,0 +1,208 @@
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Lang,1,13,17]; @symbol_usingAlias = [Lang,1,21,25]; ]
+using Toybox.Lang as :Lang;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc"; @line = 3; @symbol_moduledef = [InkbirdParser,3,7,20]; ]
+module InkbirdParser {
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc"; @line = 5; @symbol_functiondef = [parsePayload,5,13,25]; @symbol_param<0> = [bytes,5,26,31]; ]
+    function parsePayload(bytes) {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_5_33_31_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 6 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_stmt:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_12_6_62_begin:
+        %tmp.1 = lgetv %bytes;
+        symbol [ bytes %tmp.1 6 12 17 ];
+        %tmp.2 = null;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bt %tmp.3 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_true;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_29_6_62_false:
+        %tmp.4 = lgetv %bytes;
+        symbol [ bytes %tmp.4 6 31 36 ];
+        %tmp.5 = as %tmp.4 { (!Null) };
+        symbol [ Lang %tmp.6 6 48 52 ];
+        %tmp.6 = getm $.Toybox.Lang;
+        symbol [ ByteArray %tmp.7 6 53 62 ];
+        %tmp.7 = getv %tmp.6 :ByteArray;
+        %tmp.8 = isa %tmp.5 %tmp.7;
+        %tmp.9 = not %tmp.8;
+        push %tmp.9;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_29_6_62_end:
+        %tmp.10 = phi [%tmp.3 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_12_6_62_begin] [%tmp.9 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_29_6_62_false] [%tmp.10 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_29_6_62_end];
+        bf %tmp.10 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_65_6_80_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 6 67 ]
+        %tmp.11 = null;
+        ret %tmp.11;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_65_6_80_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_6_8_6_80_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 8 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_5_33_31_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_5_33_31_4_stop" ]
+        %byteArray.1 = local;
+        symbol [ byteArray %byteArray.1 8 12 21 ];
+        %tmp.12 = lgetv %bytes;
+        symbol [ bytes %tmp.12 8 24 29 ];
+        %tmp.13 = as %tmp.12 Lang.ByteArray;
+        symbol [ Lang %tmp.13 8 33 37 ];
+        symbol [ ByteArray %tmp.13 8 38 47 ];
+        lputv %byteArray.1 %tmp.13;
+        symbol [ byteArray %byteArray.1 8 12 21 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 9 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_8_9_49_if_stmt:
+        %tmp.14 = lgetv %byteArray.1;
+        symbol [ byteArray %tmp.14 9 12 21 ];
+        symbol [ size %tmp.15 9 22 26 ];
+        %tmp.15 = getv function %tmp.14 :size;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = 4;
+        %tmp.18 = lt %tmp.16 %tmp.17;
+        bf %tmp.18 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_8_9_49_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_8_9_49_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_34_9_49_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 9 36 ]
+        %tmp.19 = null;
+        ret %tmp.19;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_34_9_49_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_8_9_49_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_9_8_9_49_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 11 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 13 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_stop" ]
+        %rawTempLE.2 = local;
+        symbol [ rawTempLE %rawTempLE.2 13 16 25 ];
+        %tmp.20 = lgetv %byteArray.1;
+        symbol [ byteArray %tmp.20 13 28 37 ];
+        symbol [ decodeNumber %tmp.21 13 38 50 ];
+        %tmp.21 = getv function %tmp.20 :decodeNumber;
+        symbol [ Lang %tmp.22 14 16 20 ];
+        %tmp.22 = getm $.Toybox.Lang;
+        symbol [ NUMBER_FORMAT_SINT16 %tmp.23 14 21 41 ];
+        %tmp.23 = getv %tmp.22 :NUMBER_FORMAT_SINT16;
+        %tmp.24 = newd 2;
+        %tmp.26 = const :offset;
+        symbol [ offset %tmp.26 15 18 24 const ];
+        %tmp.27 = 0;
+        %tmp.28 = dup %tmp.24;
+        %tmp.29 = aputv %tmp.28 %tmp.26 %tmp.27;
+        %tmp.31 = const :endianness;
+        symbol [ endianness %tmp.31 15 32 42 const ];
+        symbol [ Lang %tmp.32 15 46 50 ];
+        %tmp.32 = getm $.Toybox.Lang;
+        symbol [ ENDIAN_LITTLE %tmp.33 15 51 64 ];
+        %tmp.33 = getv %tmp.32 :ENDIAN_LITTLE;
+        %tmp.34 = dup %tmp.29;
+        %tmp.35 = aputv %tmp.34 %tmp.31 %tmp.33;
+        %tmp.36 = invoke %tmp.20 %tmp.21(%tmp.23, %tmp.35);
+        %tmp.37 = as %tmp.36 Lang.Number;
+        symbol [ Lang %tmp.37 16 17 21 ];
+        symbol [ Number %tmp.37 16 22 28 ];
+        lputv %rawTempLE.2 %tmp.37;
+        symbol [ rawTempLE %rawTempLE.2 13 16 25 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 17 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_stop" ]
+        %temp.3 = local;
+        symbol [ temp %temp.3 17 16 20 ];
+        %tmp.38 = lgetv %rawTempLE.2;
+        symbol [ rawTempLE %tmp.38 17 23 32 ];
+        symbol [ toFloat %tmp.39 17 33 40 ];
+        %tmp.39 = getv function %tmp.38 :toFloat;
+        %tmp.40 = invoke %tmp.38 %tmp.39();
+        %tmp.41 = 100.0;
+        %tmp.42 = div %tmp.40 %tmp.41;
+        lputv %temp.3 %tmp.42;
+        symbol [ temp %temp.3 17 16 20 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 20 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_stop" ]
+        %rawHumLE.4 = local;
+        symbol [ rawHumLE %rawHumLE.4 20 16 24 ];
+        %tmp.43 = lgetv %byteArray.1;
+        symbol [ byteArray %tmp.43 20 27 36 ];
+        symbol [ decodeNumber %tmp.44 20 37 49 ];
+        %tmp.44 = getv function %tmp.43 :decodeNumber;
+        symbol [ Lang %tmp.45 21 16 20 ];
+        %tmp.45 = getm $.Toybox.Lang;
+        symbol [ NUMBER_FORMAT_UINT16 %tmp.46 21 21 41 ];
+        %tmp.46 = getv %tmp.45 :NUMBER_FORMAT_UINT16;
+        %tmp.47 = newd 2;
+        %tmp.49 = const :offset;
+        symbol [ offset %tmp.49 22 18 24 const ];
+        %tmp.50 = 2;
+        %tmp.51 = dup %tmp.47;
+        %tmp.52 = aputv %tmp.51 %tmp.49 %tmp.50;
+        %tmp.54 = const :endianness;
+        symbol [ endianness %tmp.54 22 32 42 const ];
+        symbol [ Lang %tmp.55 22 46 50 ];
+        %tmp.55 = getm $.Toybox.Lang;
+        symbol [ ENDIAN_LITTLE %tmp.56 22 51 64 ];
+        %tmp.56 = getv %tmp.55 :ENDIAN_LITTLE;
+        %tmp.57 = dup %tmp.52;
+        %tmp.58 = aputv %tmp.57 %tmp.54 %tmp.56;
+        %tmp.59 = invoke %tmp.43 %tmp.44(%tmp.46, %tmp.58);
+        %tmp.60 = as %tmp.59 Lang.Number;
+        symbol [ Lang %tmp.60 23 17 21 ];
+        symbol [ Number %tmp.60 23 22 28 ];
+        lputv %rawHumLE.4 %tmp.60;
+        symbol [ rawHumLE %rawHumLE.4 20 16 24 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 24 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_stop" ]
+        %humidity.5 = local;
+        symbol [ humidity %humidity.5 24 16 24 ];
+        %tmp.61 = lgetv %rawHumLE.4;
+        symbol [ rawHumLE %tmp.61 24 27 35 ];
+        symbol [ toFloat %tmp.62 24 36 43 ];
+        %tmp.62 = getv function %tmp.61 :toFloat;
+        %tmp.63 = invoke %tmp.61 %tmp.62();
+        %tmp.64 = 100.0;
+        %tmp.65 = div %tmp.63 %tmp.64;
+        lputv %humidity.5 %tmp.65;
+        symbol [ humidity %humidity.5 24 16 24 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 26 12 ]
+        %tmp.66 = newa 2;
+        %tmp.67 = lgetv %temp.3;
+        symbol [ temp %tmp.67 26 20 24 ];
+        %tmp.68 = dup %tmp.66;
+        %tmp.69 = aputv %tmp.68 0 %tmp.67;
+        %tmp.70 = lgetv %humidity.5;
+        symbol [ humidity %tmp.70 26 26 34 ];
+        %tmp.71 = dup %tmp.69;
+        %tmp.72 = aputv %tmp.71 1 %tmp.70;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+        ret %tmp.72;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_12_27_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_catch:
+        %tmp.73 = exception;
+        push %tmp.73;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 27 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_27_10_29_8_end" ]
+        %e.6 = local;
+        symbol [ e %e.6 27 17 18 ];
+        %tmp.74 = dup %tmp.73;
+        lputv %e.6 %tmp.74;
+        symbol [ e %e.6 27 17 18 ];
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_27_10_29_8_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_27_10_29_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_27_10_29_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally;
+        throw %tmp.73;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_11_8_29_8_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc" 30 8 ]
+        %tmp.75 = null;
+        ret %tmp.75;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdParser_mc_5_33_31_4_stop:
+    }
+}
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdParser.mc"; @line = 1; ]
+<init> {
+}

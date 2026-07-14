@@ -1,0 +1,8 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">INKBIRD</string>
+    <string id="fit_label">Inkbird Temperature</string>
+    <string id="fit_units">°C</string>
+    
+    <string id="fit_hum_label">Inkbird Humidity</string>
+    <string id="fit_hum_units">%</string>
+</strings>

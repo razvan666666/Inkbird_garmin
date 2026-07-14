@@ -1,0 +1,860 @@
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; @symbol_usingAlias = [Ui,1,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [BluetoothLowEnergy,2,13,31]; @symbol_usingAlias = [Ble,2,35,38]; ]
+using Toybox.BluetoothLowEnergy as :Ble;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Graphics,3,13,21]; @symbol_usingAlias = [Gfx,3,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [FitContributor,4,13,27]; @symbol_usingAlias = [Fit,4,31,34]; ]
+using Toybox.FitContributor as :Fit;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 6; @symbol_classdef = [InkbirdDataField,6,6,22]; @symbol_extends<0> = [Ui,6,31,33]; @symbol_extends<1> = [DataField,6,34,43]; ]
+class InkbirdDataField extends Ui.DataField {
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 7; @position = 16; @symbol_vardef = [_tempValue,7,16,26]; @symbol_type<0> = [Toybox,7,30,36]; @symbol_type<1> = [Lang,7,37,41]; @symbol_type<2> = [Float,7,42,47]; ]
+    private
+    var _tempValue as Toybox.Lang.Float or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 8; @position = 16; @symbol_vardef = [_humValue,8,16,25]; @symbol_type<0> = [Toybox,8,29,35]; @symbol_type<1> = [Lang,8,36,40]; @symbol_type<2> = [Float,8,41,46]; ]
+    private
+    var _humValue as Toybox.Lang.Float or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 10; @position = 16; @symbol_vardef = [_bleDelegate,10,16,28]; @symbol_type<0> = [DataFieldBleDelegate,10,32,52]; ]
+    private
+    var _bleDelegate as DataFieldBleDelegate or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 11; @position = 16; @symbol_vardef = [_isScanningOrConnected,11,16,38]; @symbol_type<0> = [Toybox,11,42,48]; @symbol_type<1> = [Lang,11,49,53]; @symbol_type<2> = [Boolean,11,54,61]; ]
+    private
+    var _isScanningOrConnected as Toybox.Lang.Boolean = false;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 12; @position = 16; @symbol_vardef = [_bleInitialized,12,16,31]; @symbol_type<0> = [Toybox,12,35,41]; @symbol_type<1> = [Lang,12,42,46]; @symbol_type<2> = [Boolean,12,47,54]; ]
+    private
+    var _bleInitialized as Toybox.Lang.Boolean = false;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 13; @position = 16; @symbol_vardef = [_secondsCounter,13,16,31]; @symbol_type<0> = [Toybox,13,35,41]; @symbol_type<1> = [Lang,13,42,46]; @symbol_type<2> = [Number,13,47,53]; ]
+    private
+    var _secondsCounter as Toybox.Lang.Number = 0;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 16; @position = 16; @symbol_vardef = [_fitTempField,16,16,29]; @symbol_type<0> = [Fit,16,33,36]; @symbol_type<1> = [Field,16,37,42]; ]
+    private
+    var _fitTempField as Fit.Field or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 17; @position = 16; @symbol_vardef = [_fitHumidityField,17,16,33]; @symbol_type<0> = [Fit,17,37,40]; @symbol_type<1> = [Field,17,41,46]; ]
+    private
+    var _fitHumidityField as Fit.Field or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 19; @position = 18; @symbol_constdef = [INKBIRD_TEMP_FIT_ID,19,18,37]; ]
+    private
+    const INKBIRD_TEMP_FIT_ID = 0;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 20; @position = 18; @symbol_constdef = [INKBIRD_HUM_FIT_ID,20,18,36]; ]
+    private
+    const INKBIRD_HUM_FIT_ID = 1;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 22; @symbol_functiondef = [initialize,22,13,23]; ]
+    function initialize() as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_22_26_48_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 23 8 ]
+        symbol [ DataField %tmp.2 23 8 17 ];
+        %tmp.2 = getv ? :DataField;
+        symbol [ initialize %tmp.3 23 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 26 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_12_33_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 27 12 ]
+        %tmp.4 = self;
+        symbol [ createField %tmp.5 27 28 39 ];
+        %tmp.5 = getv function %tmp.4 :createField;
+        %tmp.6 = "fit_label";
+        symbol [ INKBIRD_TEMP_FIT_ID %tmp.8 29 16 35 ];
+        %tmp.8 = getv ? :INKBIRD_TEMP_FIT_ID;
+        symbol [ Fit %tmp.9 30 16 19 ];
+        %tmp.9 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_FLOAT %tmp.10 30 20 35 ];
+        %tmp.10 = getv %tmp.9 :DATA_TYPE_FLOAT;
+        %tmp.11 = newd 2;
+        %tmp.13 = const :mesgType;
+        symbol [ mesgType %tmp.13 31 18 26 const ];
+        symbol [ Fit %tmp.14 31 30 33 ];
+        %tmp.14 = getm $.Toybox.FitContributor;
+        symbol [ MESG_TYPE_RECORD %tmp.15 31 34 50 ];
+        %tmp.15 = getv %tmp.14 :MESG_TYPE_RECORD;
+        %tmp.16 = dup %tmp.11;
+        %tmp.17 = aputv %tmp.16 %tmp.13 %tmp.15;
+        %tmp.19 = const :units;
+        symbol [ units %tmp.19 31 53 58 const ];
+        %tmp.20 = "fit_units";
+        %tmp.21 = dup %tmp.17;
+        %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+        %tmp.23 = invoke %tmp.4 %tmp.5(%tmp.6, %tmp.8, %tmp.10, %tmp.22);
+        symbol [ _fitTempField ? 27 12 25 ];
+        putv self :_fitTempField %tmp.23;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_12_33_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_catch:
+        %tmp.24 = exception;
+        push %tmp.24;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 33 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_10_35_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 33 17 18 ];
+        %tmp.25 = dup %tmp.24;
+        lputv %e.1 %tmp.25;
+        symbol [ e %e.1 33 17 18 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_20_35_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 34 12 ]
+        %tmp.26 = null;
+        symbol [ _fitTempField ? 34 12 25 ];
+        putv self :_fitTempField %tmp.26;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_20_35_8_stop:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_10_35_8_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_10_35_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_33_10_35_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally;
+        throw %tmp.24;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_26_8_35_8_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 38 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_12_45_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 39 12 ]
+        %tmp.27 = self;
+        symbol [ createField %tmp.28 39 32 43 ];
+        %tmp.28 = getv function %tmp.27 :createField;
+        %tmp.29 = "fit_hum_label";
+        symbol [ INKBIRD_HUM_FIT_ID %tmp.31 41 16 34 ];
+        %tmp.31 = getv ? :INKBIRD_HUM_FIT_ID;
+        symbol [ Fit %tmp.32 42 16 19 ];
+        %tmp.32 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_FLOAT %tmp.33 42 20 35 ];
+        %tmp.33 = getv %tmp.32 :DATA_TYPE_FLOAT;
+        %tmp.34 = newd 2;
+        %tmp.36 = const :mesgType;
+        symbol [ mesgType %tmp.36 43 18 26 const ];
+        symbol [ Fit %tmp.37 43 30 33 ];
+        %tmp.37 = getm $.Toybox.FitContributor;
+        symbol [ MESG_TYPE_RECORD %tmp.38 43 34 50 ];
+        %tmp.38 = getv %tmp.37 :MESG_TYPE_RECORD;
+        %tmp.39 = dup %tmp.34;
+        %tmp.40 = aputv %tmp.39 %tmp.36 %tmp.38;
+        %tmp.42 = const :units;
+        symbol [ units %tmp.42 43 53 58 const ];
+        %tmp.43 = "fit_hum_units";
+        %tmp.44 = dup %tmp.40;
+        %tmp.45 = aputv %tmp.44 %tmp.42 %tmp.43;
+        %tmp.46 = invoke %tmp.27 %tmp.28(%tmp.29, %tmp.31, %tmp.33, %tmp.45);
+        symbol [ _fitHumidityField ? 39 12 29 ];
+        putv self :_fitHumidityField %tmp.46;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_12_45_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_catch:
+        %tmp.47 = exception;
+        push %tmp.47;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 45 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_10_47_8_end" ]
+        %e.2 = local;
+        symbol [ e %e.2 45 17 18 ];
+        %tmp.48 = dup %tmp.47;
+        lputv %e.2 %tmp.48;
+        symbol [ e %e.2 45 17 18 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_20_47_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 46 12 ]
+        %tmp.49 = null;
+        symbol [ _fitHumidityField ? 46 12 29 ];
+        putv self :_fitHumidityField %tmp.49;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_20_47_8_stop:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_10_47_8_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_10_47_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_45_10_47_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally;
+        throw %tmp.47;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_38_8_47_8_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_22_26_48_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 50; @symbol_functiondef = [onLayout,50,13,21]; @symbol_param<0> = [dc,50,22,24]; ]
+    function onLayout(dc) {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_50_26_52_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 51 8 ]
+        ret ?;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_50_26_52_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 54; @symbol_functiondef = [safeInitializeBle,54,21,38]; ]
+    private
+    function safeInitializeBle() as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_54_49_74_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 55 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_12_71_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 56 12 ]
+        symbol [ DataFieldBleDelegate %tmp.4 56 31 51 ];
+        %tmp.4 = getv ? :DataFieldBleDelegate;
+        %tmp.5 = self;
+        symbol [ method %tmp.6 56 52 58 ];
+        %tmp.6 = getv function %tmp.5 :method;
+        %tmp.8 = const :onDataReceived;
+        symbol [ onDataReceived %tmp.8 56 60 74 const ];
+        %tmp.9 = invoke %tmp.5 %tmp.6(%tmp.8);
+        %tmp.1 = newc %tmp.4 (%tmp.9);
+        symbol [ _bleDelegate ? 56 12 24 ];
+        putv self :_bleDelegate %tmp.1;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 57 12 ]
+        symbol [ Ble %tmp.10 57 12 15 ];
+        %tmp.10 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setDelegate %tmp.11 57 16 27 ];
+        %tmp.11 = getv function %tmp.10 :setDelegate;
+        symbol [ _bleDelegate %tmp.13 57 28 40 ];
+        %tmp.13 = getv ? :_bleDelegate;
+        invoke %tmp.10 %tmp.11(%tmp.13);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 59 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_12_71_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_12_71_8_stop" ]
+        %inkbirdProfile.1 = local;
+        symbol [ inkbirdProfile %inkbirdProfile.1 59 16 30 ];
+        %tmp.14 = newd 2;
+        %tmp.16 = const :uuid;
+        symbol [ uuid %tmp.16 60 17 21 const ];
+        symbol [ Ble %tmp.17 60 25 28 ];
+        %tmp.17 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.18 60 29 41 ];
+        %tmp.18 = getv function %tmp.17 :stringToUuid;
+        %tmp.19 = "0000fff0-0000-1000-8000-00805f9b34fb";
+        %tmp.20 = invoke %tmp.17 %tmp.18(%tmp.19);
+        %tmp.21 = dup %tmp.14;
+        %tmp.22 = aputv %tmp.21 %tmp.16 %tmp.20;
+        %tmp.24 = const :characteristics;
+        symbol [ characteristics %tmp.24 61 17 32 const ];
+        %tmp.25 = newa 1;
+        %tmp.26 = newd 1;
+        %tmp.28 = const :uuid;
+        symbol [ uuid %tmp.28 63 25 29 const ];
+        symbol [ Ble %tmp.29 63 33 36 ];
+        %tmp.29 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.30 63 37 49 ];
+        %tmp.30 = getv function %tmp.29 :stringToUuid;
+        %tmp.31 = "0000fff2-0000-1000-8000-00805f9b34fb";
+        %tmp.32 = invoke %tmp.29 %tmp.30(%tmp.31);
+        %tmp.33 = dup %tmp.26;
+        %tmp.34 = aputv %tmp.33 %tmp.28 %tmp.32;
+        %tmp.35 = dup %tmp.25;
+        %tmp.36 = aputv %tmp.35 0 %tmp.34;
+        %tmp.37 = dup %tmp.22;
+        %tmp.38 = aputv %tmp.37 %tmp.24 %tmp.36;
+        lputv %inkbirdProfile.1 %tmp.38;
+        symbol [ inkbirdProfile %inkbirdProfile.1 59 16 30 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 67 12 ]
+        symbol [ Ble %tmp.39 67 12 15 ];
+        %tmp.39 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ registerProfile %tmp.40 67 16 31 ];
+        %tmp.40 = getv function %tmp.39 :registerProfile;
+        %tmp.41 = lgetv %inkbirdProfile.1;
+        symbol [ inkbirdProfile %tmp.41 67 32 46 ];
+        invoke %tmp.39 %tmp.40(%tmp.41);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 69 12 ]
+        %tmp.42 = self;
+        symbol [ triggerBlePollLoop %tmp.43 69 12 30 ];
+        %tmp.43 = getv function %tmp.42 :triggerBlePollLoop;
+        invoke %tmp.42 %tmp.43();
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 70 12 ]
+        %tmp.44 = true;
+        symbol [ _bleInitialized ? 70 12 27 ];
+        putv self :_bleInitialized %tmp.44;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_12_71_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_catch:
+        %tmp.45 = exception;
+        push %tmp.45;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 71 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_10_73_8_end" ]
+        %e.2 = local;
+        symbol [ e %e.2 71 17 18 ];
+        %tmp.46 = dup %tmp.45;
+        lputv %e.2 %tmp.46;
+        symbol [ e %e.2 71 17 18 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_20_73_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 72 12 ]
+        %tmp.47 = false;
+        symbol [ _bleInitialized ? 72 12 27 ];
+        putv self :_bleInitialized %tmp.47;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_20_73_8_stop:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_10_73_8_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_10_73_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_71_10_73_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally;
+        throw %tmp.45;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_55_8_73_8_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_54_49_74_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 77; @symbol_functiondef = [onDataReceived,77,13,27]; @symbol_param<0> = [data,77,28,32]; @symbol_param<0>_type<0> = [Toybox,77,36,42]; @symbol_param<0>_type<1> = [Lang,77,43,47]; @symbol_param<0>_type<2> = [Array,77,48,53]; ]
+    function onDataReceived(data as Toybox.Lang.Array) as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_77_63_92_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 78 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_stmt:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_12_78_64_begin:
+        %tmp.1 = lgetv %data;
+        symbol [ data %tmp.1 78 12 16 ];
+        symbol [ Toybox %tmp.3 78 28 34 ];
+        %tmp.3 = getv ? :Toybox;
+        symbol [ Lang %tmp.4 78 35 39 ];
+        %tmp.4 = getv %tmp.3 :Lang;
+        symbol [ Array %tmp.5 78 40 45 ];
+        %tmp.5 = getv %tmp.4 :Array;
+        %tmp.6 = isa %tmp.1 %tmp.5;
+        bf %tmp.6 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_49_78_64_true:
+        %tmp.7 = lgetv %data;
+        symbol [ data %tmp.7 78 49 53 ];
+        %tmp.8 = as %tmp.7 { (Toybox.Lang.Array) };
+        symbol [ size %tmp.9 78 54 58 ];
+        %tmp.9 = getv function %tmp.8 :size;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        %tmp.11 = 2;
+        %tmp.12 = gte %tmp.10 %tmp.11;
+        push %tmp.12;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_49_78_64_end:
+        %tmp.13 = phi [%tmp.6 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_12_78_64_begin] [%tmp.12 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_49_78_64_true] [%tmp.13 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_49_78_64_end];
+        bf %tmp.13 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_67_89_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 79 12 ]
+        %tmp.14 = lgetv %data;
+        symbol [ data %tmp.14 79 25 29 ];
+        %tmp.15 = as %tmp.14 { (Toybox.Lang.Array) };
+        %tmp.16 = 0;
+        %tmp.17 = agetv %tmp.15 %tmp.16;
+        %tmp.18 = as %tmp.17 Toybox.Lang.Float;
+        symbol [ Toybox %tmp.18 79 36 42 ];
+        symbol [ Lang %tmp.18 79 43 47 ];
+        symbol [ Float %tmp.18 79 48 53 ];
+        symbol [ _tempValue ? 79 12 22 ];
+        putv self :_tempValue %tmp.18;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 80 12 ]
+        %tmp.19 = lgetv %data;
+        symbol [ data %tmp.19 80 24 28 ];
+        %tmp.20 = as %tmp.19 { (Toybox.Lang.Array) };
+        %tmp.21 = 1;
+        %tmp.22 = agetv %tmp.20 %tmp.21;
+        %tmp.23 = as %tmp.22 Toybox.Lang.Float;
+        symbol [ Toybox %tmp.23 80 35 41 ];
+        symbol [ Lang %tmp.23 80 42 46 ];
+        symbol [ Float %tmp.23 80 47 52 ];
+        symbol [ _humValue ? 80 12 21 ];
+        putv self :_humValue %tmp.23;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 83 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_stmt:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_16_83_55_begin:
+        symbol [ _fitTempField %tmp.25 83 16 29 ];
+        %tmp.25 = getv ? :_fitTempField;
+        %tmp.26 = null;
+        %tmp.27 = ne %tmp.25 %tmp.26;
+        bf %tmp.27 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_41_83_55_true:
+        symbol [ _tempValue %tmp.29 83 41 51 ];
+        %tmp.29 = getv ? :_tempValue;
+        %tmp.30 = null;
+        %tmp.31 = ne %tmp.29 %tmp.30;
+        push %tmp.31;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_41_83_55_end:
+        %tmp.32 = phi [%tmp.27 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_16_83_55_begin] [%tmp.31 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_41_83_55_true] [%tmp.32 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_41_83_55_end];
+        bf %tmp.32 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_61_85_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 84 16 ]
+        symbol [ _fitTempField %tmp.34 84 16 29 ];
+        %tmp.34 = getv ? :_fitTempField;
+        %tmp.35 = as %tmp.34 { (!Null) };
+        symbol [ setData %tmp.36 84 30 37 ];
+        %tmp.36 = getv function %tmp.35 :setData;
+        symbol [ _tempValue %tmp.38 84 38 48 ];
+        %tmp.38 = getv ? :_tempValue;
+        %tmp.39 = as %tmp.38 { (!Null) };
+        invoke %tmp.35 %tmp.36(%tmp.39);
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_61_85_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_83_12_85_12_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 86 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_stmt:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_16_86_58_begin:
+        symbol [ _fitHumidityField %tmp.41 86 16 33 ];
+        %tmp.41 = getv ? :_fitHumidityField;
+        %tmp.42 = null;
+        %tmp.43 = ne %tmp.41 %tmp.42;
+        bf %tmp.43 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_45_86_58_true:
+        symbol [ _humValue %tmp.45 86 45 54 ];
+        %tmp.45 = getv ? :_humValue;
+        %tmp.46 = null;
+        %tmp.47 = ne %tmp.45 %tmp.46;
+        push %tmp.47;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_45_86_58_end:
+        %tmp.48 = phi [%tmp.43 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_16_86_58_begin] [%tmp.47 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_45_86_58_true] [%tmp.48 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_45_86_58_end];
+        bf %tmp.48 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_64_88_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 87 16 ]
+        symbol [ _fitHumidityField %tmp.50 87 16 33 ];
+        %tmp.50 = getv ? :_fitHumidityField;
+        %tmp.51 = as %tmp.50 { (!Null) };
+        symbol [ setData %tmp.52 87 34 41 ];
+        %tmp.52 = getv function %tmp.51 :setData;
+        symbol [ _humValue %tmp.54 87 42 51 ];
+        %tmp.54 = getv ? :_humValue;
+        %tmp.55 = as %tmp.54 { (!Null) };
+        invoke %tmp.51 %tmp.52(%tmp.55);
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_64_88_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_86_12_88_12_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_67_89_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_78_8_89_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 90 8 ]
+        %tmp.56 = false;
+        symbol [ _isScanningOrConnected ? 90 8 30 ];
+        putv self :_isScanningOrConnected %tmp.56;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 91 8 ]
+        symbol [ Ui %tmp.57 91 8 10 ];
+        %tmp.57 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.58 91 11 24 ];
+        %tmp.58 = getv function %tmp.57 :requestUpdate;
+        invoke %tmp.57 %tmp.58();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_77_63_92_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 94; @symbol_functiondef = [triggerBlePollLoop,94,13,31]; ]
+    function triggerBlePollLoop() as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_94_42_107_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 95 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_12_104_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 96 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_12_101_12_if_stmt:
+        symbol [ _isScanningOrConnected %tmp.2 96 16 38 ];
+        %tmp.2 = getv ? :_isScanningOrConnected;
+        bf %tmp.2 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_12_101_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_12_101_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_40_101_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 97 16 ]
+        symbol [ Ble %tmp.3 97 16 19 ];
+        %tmp.3 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setScanState %tmp.4 97 20 32 ];
+        %tmp.4 = getv function %tmp.3 :setScanState;
+        symbol [ Ble %tmp.5 97 33 36 ];
+        %tmp.5 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_OFF %tmp.6 97 37 51 ];
+        %tmp.6 = getv %tmp.5 :SCAN_STATE_OFF;
+        invoke %tmp.3 %tmp.4(%tmp.6);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 98 16 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_16_100_16_if_stmt:
+        symbol [ _bleDelegate %tmp.8 98 20 32 ];
+        %tmp.8 = getv ? :_bleDelegate;
+        %tmp.9 = null;
+        %tmp.10 = ne %tmp.8 %tmp.9;
+        bf %tmp.10 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_16_100_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_16_100_16_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_42_100_16_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 99 20 ]
+        symbol [ _bleDelegate %tmp.12 99 20 32 ];
+        %tmp.12 = getv ? :_bleDelegate;
+        %tmp.13 = as %tmp.12 { (!Null) };
+        symbol [ disconnectCurrentDevice %tmp.14 99 33 56 ];
+        %tmp.14 = getv function %tmp.13 :disconnectCurrentDevice;
+        invoke %tmp.13 %tmp.14();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_42_100_16_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_16_100_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_98_16_100_16_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_40_101_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_12_101_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_96_12_101_12_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 102 12 ]
+        %tmp.15 = true;
+        symbol [ _isScanningOrConnected ? 102 12 34 ];
+        putv self :_isScanningOrConnected %tmp.15;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 103 12 ]
+        symbol [ Ble %tmp.16 103 12 15 ];
+        %tmp.16 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setScanState %tmp.17 103 16 28 ];
+        %tmp.17 = getv function %tmp.16 :setScanState;
+        symbol [ Ble %tmp.18 103 29 32 ];
+        %tmp.18 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_SCANNING %tmp.19 103 33 52 ];
+        %tmp.19 = getv %tmp.18 :SCAN_STATE_SCANNING;
+        invoke %tmp.16 %tmp.17(%tmp.19);
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_12_104_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_catch:
+        %tmp.20 = exception;
+        push %tmp.20;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 104 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_10_106_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 104 17 18 ];
+        %tmp.21 = dup %tmp.20;
+        lputv %e.1 %tmp.21;
+        symbol [ e %e.1 104 17 18 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_20_106_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 105 12 ]
+        %tmp.22 = false;
+        symbol [ _isScanningOrConnected ? 105 12 34 ];
+        putv self :_isScanningOrConnected %tmp.22;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_20_106_8_stop:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_10_106_8_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_10_106_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_104_10_106_8_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally;
+        throw %tmp.20;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_95_8_106_8_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_94_42_107_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 109; @symbol_functiondef = [compute,109,13,20]; @symbol_param<0> = [info,109,21,25]; ]
+    function compute(info) {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_109_27_120_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 110 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_8_112_8_if_stmt:
+        symbol [ _bleInitialized %tmp.2 110 13 28 ];
+        %tmp.2 = getv ? :_bleInitialized;
+        %tmp.3 = not %tmp.2;
+        bf %tmp.3 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_8_112_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_8_112_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_30_112_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 111 12 ]
+        %tmp.4 = self;
+        symbol [ safeInitializeBle %tmp.5 111 12 29 ];
+        %tmp.5 = getv function %tmp.4 :safeInitializeBle;
+        invoke %tmp.4 %tmp.5();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_30_112_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_8_112_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_110_8_112_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 114 8 ]
+        symbol [ _secondsCounter %tmp.8 114 8 23 ];
+        %tmp.8 = getv ? :_secondsCounter;
+        %tmp.9 = add %tmp.8 1;
+        symbol [ _secondsCounter ? 114 8 23 ];
+        putv self :_secondsCounter dup %tmp.9;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 115 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_8_118_8_if_stmt:
+        symbol [ _secondsCounter %tmp.11 115 12 27 ];
+        %tmp.11 = getv ? :_secondsCounter;
+        %tmp.12 = 30;
+        %tmp.13 = gte %tmp.11 %tmp.12;
+        bf %tmp.13 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_8_118_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_8_118_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_35_118_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 116 12 ]
+        %tmp.14 = 0;
+        symbol [ _secondsCounter ? 116 12 27 ];
+        putv self :_secondsCounter %tmp.14;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 117 12 ]
+        %tmp.15 = self;
+        symbol [ triggerBlePollLoop %tmp.16 117 12 30 ];
+        %tmp.16 = getv function %tmp.15 :triggerBlePollLoop;
+        invoke %tmp.15 %tmp.16();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_35_118_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_8_118_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_115_8_118_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 119 8 ]
+        %tmp.17 = null;
+        ret %tmp.17;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_109_27_120_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 123; @symbol_functiondef = [onUpdate,123,13,21]; @symbol_param<0> = [dc,123,22,24]; ]
+    function onUpdate(dc) {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 124 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %bgColor.1 = local;
+        symbol [ bgColor %bgColor.1 124 12 19 ];
+        %tmp.1 = self;
+        symbol [ getBackgroundColor %tmp.2 124 22 40 ];
+        %tmp.2 = getv function %tmp.1 :getBackgroundColor;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %bgColor.1 %tmp.3;
+        symbol [ bgColor %bgColor.1 124 12 19 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 125 8 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 125 8 10 ];
+        symbol [ setColor %tmp.5 125 11 19 ];
+        %tmp.5 = getv function %tmp.4 :setColor;
+        %tmp.6 = lgetv %bgColor.1;
+        symbol [ bgColor %tmp.6 125 20 27 ];
+        symbol [ Gfx %tmp.7 125 29 32 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.8 125 33 50 ];
+        %tmp.8 = getv %tmp.7 :COLOR_TRANSPARENT;
+        invoke %tmp.4 %tmp.5(%tmp.6, %tmp.8);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 126 8 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 126 8 10 ];
+        symbol [ clear %tmp.10 126 11 16 ];
+        %tmp.10 = getv function %tmp.9 :clear;
+        invoke %tmp.9 %tmp.10();
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 128 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %fgColor.2 = local;
+        symbol [ fgColor %fgColor.2 128 12 19 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_begin:
+        %tmp.11 = lgetv %bgColor.1;
+        symbol [ bgColor %tmp.11 128 23 30 ];
+        symbol [ Gfx %tmp.12 128 34 37 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.13 128 38 49 ];
+        %tmp.13 = getv %tmp.12 :COLOR_BLACK;
+        %tmp.14 = eq %tmp.11 %tmp.13;
+        bf %tmp.14 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_else_false;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_true:
+        symbol [ Gfx %tmp.15 128 53 56 ];
+        %tmp.15 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.16 128 57 68 ];
+        %tmp.16 = getv %tmp.15 :COLOR_WHITE;
+        push %tmp.16;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_else_false:
+        symbol [ Gfx %tmp.17 128 71 74 ];
+        %tmp.17 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.18 128 75 86 ];
+        %tmp.18 = getv %tmp.17 :COLOR_BLACK;
+        push %tmp.18;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_end:
+        %tmp.19 = phi [%tmp.14 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_begin] [%tmp.16 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_true] [%tmp.18 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_else_false] [%tmp.19 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_128_22_128_75_end];
+        lputv %fgColor.2 %tmp.19;
+        symbol [ fgColor %fgColor.2 128 12 19 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 129 8 ]
+        %tmp.20 = lgetv %dc;
+        symbol [ dc %tmp.20 129 8 10 ];
+        symbol [ setColor %tmp.21 129 11 19 ];
+        %tmp.21 = getv function %tmp.20 :setColor;
+        %tmp.22 = lgetv %fgColor.2;
+        symbol [ fgColor %tmp.22 129 20 27 ];
+        symbol [ Gfx %tmp.23 129 29 32 ];
+        %tmp.23 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.24 129 33 50 ];
+        %tmp.24 = getv %tmp.23 :COLOR_TRANSPARENT;
+        invoke %tmp.20 %tmp.21(%tmp.22, %tmp.24);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 131 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %width.3 = local;
+        symbol [ width %width.3 131 12 17 ];
+        %tmp.25 = lgetv %dc;
+        symbol [ dc %tmp.25 131 20 22 ];
+        symbol [ getWidth %tmp.26 131 23 31 ];
+        %tmp.26 = getv function %tmp.25 :getWidth;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        lputv %width.3 %tmp.27;
+        symbol [ width %width.3 131 12 17 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 132 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %height.4 = local;
+        symbol [ height %height.4 132 12 18 ];
+        %tmp.28 = lgetv %dc;
+        symbol [ dc %tmp.28 132 21 23 ];
+        symbol [ getHeight %tmp.29 132 24 33 ];
+        %tmp.29 = getv function %tmp.28 :getHeight;
+        %tmp.30 = invoke %tmp.28 %tmp.29();
+        lputv %height.4 %tmp.30;
+        symbol [ height %height.4 132 12 18 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 133 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %centerX.5 = local;
+        symbol [ centerX %centerX.5 133 12 19 ];
+        %tmp.31 = lgetv %width.3;
+        symbol [ width %tmp.31 133 22 27 ];
+        %tmp.32 = 2;
+        %tmp.33 = div %tmp.31 %tmp.32;
+        lputv %centerX.5 %tmp.33;
+        symbol [ centerX %centerX.5 133 12 19 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 136 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %tempString.6 = local;
+        symbol [ tempString %tempString.6 136 12 22 ];
+        %tmp.34 = "-- °C";
+        lputv %tempString.6 %tmp.34;
+        symbol [ tempString %tempString.6 136 12 22 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 137 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %humString.7 = local;
+        symbol [ humString %humString.7 137 12 21 ];
+        %tmp.35 = "-- %";
+        lputv %humString.7 %tmp.35;
+        symbol [ humString %humString.7 137 12 21 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 139 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_8_141_8_if_stmt:
+        symbol [ _tempValue %tmp.37 139 12 22 ];
+        %tmp.37 = getv ? :_tempValue;
+        %tmp.38 = null;
+        %tmp.39 = ne %tmp.37 %tmp.38;
+        bf %tmp.39 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_8_141_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_8_141_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_32_141_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 140 12 ]
+        symbol [ _tempValue %tmp.41 140 25 35 ];
+        %tmp.41 = getv ? :_tempValue;
+        %tmp.42 = as %tmp.41 { (!Null) };
+        symbol [ format %tmp.43 140 36 42 ];
+        %tmp.43 = getv function %tmp.42 :format;
+        %tmp.44 = "%.0f";
+        %tmp.45 = invoke %tmp.42 %tmp.43(%tmp.44);
+        %tmp.46 = " °C";
+        %tmp.47 = add %tmp.45 %tmp.46;
+        lputv %tempString.6 %tmp.47;
+        symbol [ tempString %tempString.6 140 12 22 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_32_141_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_8_141_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_139_8_141_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 142 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_8_144_8_if_stmt:
+        symbol [ _humValue %tmp.49 142 12 21 ];
+        %tmp.49 = getv ? :_humValue;
+        %tmp.50 = null;
+        %tmp.51 = ne %tmp.49 %tmp.50;
+        bf %tmp.51 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_8_144_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_8_144_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_31_144_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 143 12 ]
+        symbol [ _humValue %tmp.53 143 24 33 ];
+        %tmp.53 = getv ? :_humValue;
+        %tmp.54 = as %tmp.53 { (!Null) };
+        symbol [ format %tmp.55 143 34 40 ];
+        %tmp.55 = getv function %tmp.54 :format;
+        %tmp.56 = "%.0f";
+        %tmp.57 = invoke %tmp.54 %tmp.55(%tmp.56);
+        %tmp.58 = " %";
+        %tmp.59 = add %tmp.57 %tmp.58;
+        lputv %humString.7 %tmp.59;
+        symbol [ humString %humString.7 143 12 21 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_31_144_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_8_144_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_142_8_144_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 146 8 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop" ]
+        %dataString.8 = local;
+        symbol [ dataString %dataString.8 146 12 22 ];
+        %tmp.60 = lgetv %tempString.6;
+        symbol [ tempString %tmp.60 146 25 35 ];
+        %tmp.61 = " | ";
+        %tmp.62 = add %tmp.60 %tmp.61;
+        %tmp.63 = lgetv %humString.7;
+        symbol [ humString %tmp.63 146 46 55 ];
+        %tmp.64 = add %tmp.62 %tmp.63;
+        lputv %dataString.8 %tmp.64;
+        symbol [ dataString %dataString.8 146 12 22 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 149 8 ]
+        %tmp.65 = lgetv %dc;
+        symbol [ dc %tmp.65 149 8 10 ];
+        symbol [ drawText %tmp.66 149 11 19 ];
+        %tmp.66 = getv function %tmp.65 :drawText;
+        %tmp.67 = lgetv %centerX.5;
+        symbol [ centerX %tmp.67 149 20 27 ];
+        %tmp.68 = lgetv %height.4;
+        symbol [ height %tmp.68 149 30 36 ];
+        %tmp.69 = 2;
+        %tmp.70 = div %tmp.68 %tmp.69;
+        %tmp.71 = lgetv %dc;
+        symbol [ dc %tmp.71 149 45 47 ];
+        symbol [ getFontHeight %tmp.72 149 48 61 ];
+        %tmp.72 = getv function %tmp.71 :getFontHeight;
+        symbol [ Gfx %tmp.73 149 62 65 ];
+        %tmp.73 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.74 149 66 76 ];
+        %tmp.74 = getv %tmp.73 :FONT_SMALL;
+        %tmp.75 = invoke %tmp.71 %tmp.72(%tmp.74);
+        %tmp.76 = 2;
+        %tmp.77 = div %tmp.75 %tmp.76;
+        %tmp.78 = sub %tmp.70 %tmp.77;
+        symbol [ Gfx %tmp.79 149 84 87 ];
+        %tmp.79 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.80 149 88 98 ];
+        %tmp.80 = getv %tmp.79 :FONT_SMALL;
+        %tmp.81 = lgetv %dataString.8;
+        symbol [ dataString %tmp.81 149 100 110 ];
+        symbol [ Gfx %tmp.82 149 112 115 ];
+        %tmp.82 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.83 149 116 135 ];
+        %tmp.83 = getv %tmp.82 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.65 %tmp.66(%tmp.67, %tmp.78, %tmp.80, %tmp.81, %tmp.83);
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_123_26_150_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 152; @symbol_functiondef = [onHide,152,13,19]; ]
+    function onHide() {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_152_22_159_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 153 8 ]
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_beginTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_endTry @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_beginTry:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_12_158_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 154 12 ]
+        symbol [ Ble %tmp.1 154 12 15 ];
+        %tmp.1 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setScanState %tmp.2 154 16 28 ];
+        %tmp.2 = getv function %tmp.1 :setScanState;
+        symbol [ Ble %tmp.3 154 29 32 ];
+        %tmp.3 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_OFF %tmp.4 154 33 47 ];
+        %tmp.4 = getv %tmp.3 :SCAN_STATE_OFF;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 155 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_12_157_12_if_stmt:
+        symbol [ _bleDelegate %tmp.6 155 16 28 ];
+        %tmp.6 = getv ? :_bleDelegate;
+        %tmp.7 = null;
+        %tmp.8 = ne %tmp.6 %tmp.7;
+        bf %tmp.8 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_12_157_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_12_157_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_38_157_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 156 16 ]
+        symbol [ _bleDelegate %tmp.10 156 16 28 ];
+        %tmp.10 = getv ? :_bleDelegate;
+        %tmp.11 = as %tmp.10 { (!Null) };
+        symbol [ disconnectCurrentDevice %tmp.12 156 29 52 ];
+        %tmp.12 = getv function %tmp.11 :disconnectCurrentDevice;
+        invoke %tmp.11 %tmp.12();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_38_157_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_12_157_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_155_12_157_12_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_12_158_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_endTry:
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_catch:
+        %tmp.13 = exception;
+        push %tmp.13;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc" 158 10 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_catch" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_158_10_158_22_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 158 17 18 ];
+        %tmp.14 = dup %tmp.13;
+        lputv %e.1 %tmp.14;
+        symbol [ e %e.1 158 17 18 ];
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally;
+        pop;
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_158_10_158_22_end:
+        try @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_catch @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_158_10_158_22_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_158_10_158_22_end @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally;
+        jsr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally;
+        throw %tmp.13;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_finally:
+        jsrret;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_153_8_158_22_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_InkbirdDataField_mc_152_22_159_4_stop:
+    }
+}
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\InkbirdDataField.mc"; @line = 1; ]
+<init> {
+}

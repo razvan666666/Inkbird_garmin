@@ -1,0 +1,53 @@
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Application,1,13,24]; @symbol_usingAlias = [App,1,28,31]; ]
+using Toybox.Application as :App;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 3; @symbol_classdef = [INKBIRDApp,3,6,16]; @symbol_extends<0> = [App,3,25,28]; @symbol_extends<1> = [AppBase,3,29,36]; ]
+class INKBIRDApp extends App.AppBase {
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 4; @position = 16; @symbol_vardef = [_dataFieldInstance,4,16,34]; ]
+    private
+    var _dataFieldInstance;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 6; @symbol_functiondef = [initialize,6,13,23]; ]
+    function initialize() as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_INKBIRDApp_mc_6_26_8_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc" 7 8 ]
+        symbol [ AppBase %tmp.2 7 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 7 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_INKBIRDApp_mc_6_26_8_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 10; @symbol_functiondef = [onStart,10,13,20]; @symbol_param<0> = [state,10,21,26]; ]
+    function onStart(state) {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 12; @symbol_functiondef = [getInitialView,12,13,27]; ]
+    function getInitialView() {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_INKBIRDApp_mc_12_30_15_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc" 13 8 ]
+        symbol [ InkbirdDataField %tmp.4 13 33 49 ];
+        %tmp.4 = getv ? :InkbirdDataField;
+        %tmp.1 = newc %tmp.4 ();
+        symbol [ _dataFieldInstance ? 13 8 26 ];
+        putv self :_dataFieldInstance %tmp.1;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc" 14 8 ]
+        %tmp.5 = newa 1;
+        symbol [ _dataFieldInstance %tmp.7 14 17 35 ];
+        %tmp.7 = getv ? :_dataFieldInstance;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 0 %tmp.7;
+        ret %tmp.9;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_INKBIRDApp_mc_12_30_15_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 17; @symbol_functiondef = [onStop,17,13,19]; @symbol_param<0> = [state,17,20,25]; ]
+    function onStop(state) {
+    }
+}
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\INKBIRDApp.mc"; @line = 1; ]
+<init> {
+}

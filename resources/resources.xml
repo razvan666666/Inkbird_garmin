@@ -1,0 +1,21 @@
+<resources>
+    <fitContributions>
+        <!-- Câmpul ID 0: Temperatura -->
+        <fitField id="0" 
+                  displayInChart="true" 
+                  displayInActivitySummary="true" 
+                  sortOrder="0" 
+                  precision="1" 
+                  dataLabel="@Strings.fit_label" 
+                  unitLabel="@Strings.fit_units" />
+                  
+        <!-- Câmpul ID 1: Umiditatea (Adăugat) -->
+        <fitField id="1" 
+                  displayInChart="true" 
+                  displayInActivitySummary="true" 
+                  sortOrder="1" 
+                  precision="0" 
+                  dataLabel="@Strings.fit_hum_label" 
+                  unitLabel="@Strings.fit_hum_units" />
+    </fitContributions>
+</resources>

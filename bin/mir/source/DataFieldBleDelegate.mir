@@ -1,0 +1,379 @@
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [BluetoothLowEnergy,1,13,31]; @symbol_usingAlias = [Ble,1,35,38]; ]
+using Toybox.BluetoothLowEnergy as :Ble;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Lang,2,13,17]; @symbol_usingAlias = [Lang,2,21,25]; ]
+using Toybox.Lang as :Lang;
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 4; @symbol_classdef = [DataFieldBleDelegate,4,6,26]; @symbol_extends<0> = [Ble,4,35,38]; @symbol_extends<1> = [BleDelegate,4,39,50]; ]
+class DataFieldBleDelegate extends Ble.BleDelegate {
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 4; ]
+    <init> {
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 8 16 ]
+        symbol [ Ble %tmp.1 8 31 34 ];
+        %tmp.1 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.2 8 35 47 ];
+        %tmp.2 = getv function %tmp.1 :stringToUuid;
+        %tmp.3 = "0000fff0-0000-1000-8000-00805f9b34fb";
+        %tmp.4 = invoke %tmp.1 %tmp.2(%tmp.3);
+        putv self :SERVICE_UUID %tmp.4;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 9 16 ]
+        symbol [ Ble %tmp.5 9 31 34 ];
+        %tmp.5 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.6 9 35 47 ];
+        %tmp.6 = getv function %tmp.5 :stringToUuid;
+        %tmp.7 = "0000fff2-0000-1000-8000-00805f9b34fb";
+        %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
+        putv self :CHAR_UUID %tmp.8;
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 5; @position = 16; @symbol_vardef = [_outputCallback,5,16,31]; ]
+    private
+    var _outputCallback;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 6; @position = 18; @symbol_constdef = [TARGET_MAC,6,18,28]; ]
+    private
+    const TARGET_MAC = "49:25:09:15:00:E9";
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 8; @position = 16; @symbol_vardef = [SERVICE_UUID,8,16,28]; ]
+    private
+    var SERVICE_UUID;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 9; @position = 16; @symbol_vardef = [CHAR_UUID,9,16,25]; ]
+    private
+    var CHAR_UUID;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 11; @position = 16; @symbol_vardef = [_activeDevice,11,16,29]; @symbol_type<0> = [Ble,11,33,36]; @symbol_type<1> = [Device,11,37,43]; ]
+    private
+    var _activeDevice as Ble.Device or Null = null;
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 13; @symbol_functiondef = [initialize,13,13,23]; @symbol_param<0> = [callback,13,24,32]; ]
+    function initialize(callback) as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_13_34_16_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 14 8 ]
+        symbol [ BleDelegate %tmp.2 14 8 19 ];
+        %tmp.2 = getv ? :BleDelegate;
+        symbol [ initialize %tmp.3 14 20 30 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 15 8 ]
+        %tmp.4 = lgetv %callback;
+        symbol [ callback %tmp.4 15 26 34 ];
+        symbol [ _outputCallback ? 15 8 23 ];
+        putv self :_outputCallback %tmp.4;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_13_34_16_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 18; @symbol_functiondef = [onScanResults,18,13,26]; @symbol_param<0> = [scanResults,18,27,38]; @symbol_param<0>_type<0> = [Ble,18,42,45]; @symbol_param<0>_type<1> = [Iterator,18,46,54]; ]
+    function onScanResults(scanResults as Ble.Iterator) as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_18_64_29_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 19 8 ]
+        for @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_test @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_incr @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_init:
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_begin" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_end" ]
+        %res.1 = local;
+        symbol [ res %res.1 19 17 20 ];
+        %tmp.1 = lgetv %scanResults;
+        symbol [ scanResults %tmp.1 19 23 34 ];
+        symbol [ next %tmp.2 19 35 39 ];
+        %tmp.2 = getv function %tmp.1 :next;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %res.1 %tmp.3;
+        symbol [ res %res.1 19 17 20 ];
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_test:
+        %tmp.4 = lgetv %res.1;
+        symbol [ res %tmp.4 19 43 46 ];
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_begin:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_82_28_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 20 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_12_27_12_if_stmt:
+        %tmp.7 = lgetv %res.1;
+        symbol [ res %tmp.7 20 16 19 ];
+        %tmp.8 = as %tmp.7 { (!Null) };
+        symbol [ Ble %tmp.9 20 31 34 ];
+        %tmp.9 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ ScanResult %tmp.10 20 35 45 ];
+        %tmp.10 = getv %tmp.9 :ScanResult;
+        %tmp.11 = isa %tmp.8 %tmp.10;
+        bf %tmp.11 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_12_27_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_12_27_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_47_27_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 21 16 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_47_27_12_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_47_27_12_stop" ]
+        %scanResult.2 = local;
+        symbol [ scanResult %scanResult.2 21 20 30 ];
+        %tmp.12 = lgetv %res.1;
+        symbol [ res %tmp.12 21 33 36 ];
+        %tmp.13 = as %tmp.12 { (Ble.ScanResult) && (!Null) };
+        %tmp.14 = as %tmp.13 Ble.ScanResult;
+        symbol [ Ble %tmp.14 21 40 43 ];
+        symbol [ ScanResult %tmp.14 21 44 54 ];
+        lputv %scanResult.2 %tmp.14;
+        symbol [ scanResult %scanResult.2 21 20 30 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 22 16 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_16_26_16_if_stmt:
+        %tmp.15 = lgetv %scanResult.2;
+        symbol [ scanResult %tmp.15 22 20 30 ];
+        symbol [ hasAddress %tmp.16 22 31 41 ];
+        %tmp.16 = getv function %tmp.15 :hasAddress;
+        symbol [ TARGET_MAC %tmp.18 22 42 52 ];
+        %tmp.18 = getv ? :TARGET_MAC;
+        %tmp.19 = invoke %tmp.15 %tmp.16(%tmp.18);
+        bf %tmp.19 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_16_26_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_16_26_16_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_55_26_16_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 23 20 ]
+        symbol [ Ble %tmp.20 23 20 23 ];
+        %tmp.20 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setScanState %tmp.21 23 24 36 ];
+        %tmp.21 = getv function %tmp.20 :setScanState;
+        symbol [ Ble %tmp.22 23 37 40 ];
+        %tmp.22 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_OFF %tmp.23 23 41 55 ];
+        %tmp.23 = getv %tmp.22 :SCAN_STATE_OFF;
+        invoke %tmp.20 %tmp.21(%tmp.23);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 24 20 ]
+        symbol [ Ble %tmp.24 24 36 39 ];
+        %tmp.24 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ pairDevice %tmp.25 24 40 50 ];
+        %tmp.25 = getv function %tmp.24 :pairDevice;
+        %tmp.26 = lgetv %scanResult.2;
+        symbol [ scanResult %tmp.26 24 51 61 ];
+        %tmp.27 = invoke %tmp.24 %tmp.25(%tmp.26);
+        symbol [ _activeDevice ? 24 20 33 ];
+        putv self :_activeDevice %tmp.27;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 25 20 ]
+        ret ?;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_55_26_16_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_16_26_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_22_16_26_16_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_47_27_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_12_27_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_20_12_27_12_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_82_28_8_stop:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_incr:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 19 ]
+        %tmp.28 = lgetv %scanResults;
+        symbol [ scanResults %tmp.28 19 62 73 ];
+        symbol [ next %tmp.29 19 74 78 ];
+        %tmp.29 = getv function %tmp.28 :next;
+        %tmp.30 = invoke %tmp.28 %tmp.29();
+        lputv %res.1 %tmp.30;
+        symbol [ res %res.1 19 56 59 ];
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_test;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_19_8_28_8_for_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_18_64_29_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 31; @symbol_functiondef = [onConnectedStateChanged,31,13,36]; @symbol_param<0> = [device,31,37,43]; @symbol_param<0>_type<0> = [Ble,31,47,50]; @symbol_param<0>_type<1> = [Device,31,51,57]; @symbol_param<1> = [state,31,59,64]; @symbol_param<1>_type<0> = [Ble,31,68,71]; @symbol_param<1>_type<1> = [ConnectionState,31,72,87]; ]
+    function onConnectedStateChanged(device as Ble.Device, state as Ble.ConnectionState) as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_31_97_44_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 32 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_stmt:
+        %tmp.1 = lgetv %state;
+        symbol [ state %tmp.1 32 12 17 ];
+        symbol [ Ble %tmp.2 32 21 24 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ CONNECTION_STATE_CONNECTED %tmp.3 32 25 51 ];
+        %tmp.3 = getv %tmp.2 :CONNECTION_STATE_CONNECTED;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_false;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_53_41_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 33 12 ]
+        %tmp.5 = lgetv %device;
+        symbol [ device %tmp.5 33 28 34 ];
+        symbol [ _activeDevice ? 33 12 25 ];
+        putv self :_activeDevice %tmp.5;
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 34 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_53_41_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_53_41_8_stop" ]
+        %service.1 = local;
+        symbol [ service %service.1 34 16 23 ];
+        %tmp.6 = lgetv %device;
+        symbol [ device %tmp.6 34 26 32 ];
+        symbol [ getService %tmp.7 34 33 43 ];
+        %tmp.7 = getv function %tmp.6 :getService;
+        symbol [ SERVICE_UUID %tmp.9 34 44 56 ];
+        %tmp.9 = getv ? :SERVICE_UUID;
+        %tmp.10 = invoke %tmp.6 %tmp.7(%tmp.9);
+        %tmp.11 = as %tmp.10 Ble.Service or Null;
+        symbol [ Ble %tmp.11 34 61 64 ];
+        symbol [ Service %tmp.11 34 65 72 ];
+        lputv %service.1 %tmp.11;
+        symbol [ service %service.1 34 16 23 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 35 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_12_40_12_if_stmt:
+        %tmp.12 = lgetv %service.1;
+        symbol [ service %tmp.12 35 16 23 ];
+        %tmp.13 = null;
+        %tmp.14 = ne %tmp.12 %tmp.13;
+        bf %tmp.14 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_12_40_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_12_40_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_33_40_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 36 16 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_33_40_12_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_33_40_12_stop" ]
+        %characteristic.2 = local;
+        symbol [ characteristic %characteristic.2 36 20 34 ];
+        %tmp.15 = lgetv %service.1;
+        symbol [ service %tmp.15 36 37 44 ];
+        %tmp.16 = as %tmp.15 { (!Null) };
+        symbol [ getCharacteristic %tmp.17 36 45 62 ];
+        %tmp.17 = getv function %tmp.16 :getCharacteristic;
+        symbol [ CHAR_UUID %tmp.19 36 63 72 ];
+        %tmp.19 = getv ? :CHAR_UUID;
+        %tmp.20 = invoke %tmp.16 %tmp.17(%tmp.19);
+        %tmp.21 = as %tmp.20 Ble.Characteristic or Null;
+        symbol [ Ble %tmp.21 36 77 80 ];
+        symbol [ Characteristic %tmp.21 36 81 95 ];
+        lputv %characteristic.2 %tmp.21;
+        symbol [ characteristic %characteristic.2 36 20 34 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 37 16 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_16_39_16_if_stmt:
+        %tmp.22 = lgetv %characteristic.2;
+        symbol [ characteristic %tmp.22 37 20 34 ];
+        %tmp.23 = null;
+        %tmp.24 = ne %tmp.22 %tmp.23;
+        bf %tmp.24 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_16_39_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_16_39_16_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_44_39_16_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 38 20 ]
+        %tmp.25 = lgetv %characteristic.2;
+        symbol [ characteristic %tmp.25 38 20 34 ];
+        %tmp.26 = as %tmp.25 { (!Null) };
+        symbol [ requestRead %tmp.27 38 35 46 ];
+        %tmp.27 = getv function %tmp.26 :requestRead;
+        invoke %tmp.26 %tmp.27();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_44_39_16_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_16_39_16_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_37_16_39_16_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_33_40_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_12_40_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_35_12_40_12_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_53_41_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_false:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 41 15 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_15_43_8_if_stmt:
+        %tmp.28 = lgetv %state;
+        symbol [ state %tmp.28 41 19 24 ];
+        symbol [ Ble %tmp.29 41 28 31 ];
+        %tmp.29 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ CONNECTION_STATE_DISCONNECTED %tmp.30 41 32 61 ];
+        %tmp.30 = getv %tmp.29 :CONNECTION_STATE_DISCONNECTED;
+        %tmp.31 = eq %tmp.28 %tmp.30;
+        bf %tmp.31 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_15_43_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_15_43_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_63_43_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 42 12 ]
+        %tmp.32 = null;
+        symbol [ _activeDevice ? 42 12 25 ];
+        putv self :_activeDevice %tmp.32;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_63_43_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_15_43_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_41_15_43_8_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_32_8_43_8_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_31_97_44_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 46; @symbol_functiondef = [onCharacteristicRead,46,13,33]; @symbol_param<0> = [characteristic,47,8,22]; @symbol_param<0>_type<0> = [Ble,47,26,29]; @symbol_param<0>_type<1> = [Characteristic,47,30,44]; @symbol_param<1> = [status,48,8,14]; @symbol_param<1>_type<0> = [Ble,48,18,21]; @symbol_param<1>_type<1> = [Status,48,22,28]; @symbol_param<2> = [value,49,8,13]; @symbol_param<2>_type<0> = [Lang,49,17,21]; @symbol_param<2>_type<1> = [ByteArray,49,22,31]; ]
+    function onCharacteristicRead(characteristic as Ble.Characteristic, status as Ble.Status, value as Lang.ByteArray) as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_50_14_58_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 51 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_stmt:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_12_51_53_begin:
+        %tmp.1 = lgetv %status;
+        symbol [ status %tmp.1 51 12 18 ];
+        symbol [ Ble %tmp.2 51 22 25 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ STATUS_SUCCESS %tmp.3 51 26 40 ];
+        %tmp.3 = getv %tmp.2 :STATUS_SUCCESS;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_44_51_53_true:
+        %tmp.5 = lgetv %value;
+        symbol [ value %tmp.5 51 44 49 ];
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        push %tmp.7;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_44_51_53_end:
+        %tmp.8 = phi [%tmp.4 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_12_51_53_begin] [%tmp.7 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_44_51_53_true] [%tmp.8 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_44_51_53_end];
+        bf %tmp.8 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_59_56_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 52 12 ]
+        [ "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_59_56_8_start" "C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_59_56_8_stop" ]
+        %parsedData.1 = local;
+        symbol [ parsedData %parsedData.1 52 16 26 ];
+        symbol [ InkbirdParser %tmp.10 52 29 42 ];
+        %tmp.10 = getv ? :InkbirdParser;
+        symbol [ parsePayload %tmp.11 52 43 55 ];
+        %tmp.11 = getv function %tmp.10 :parsePayload;
+        %tmp.12 = lgetv %value;
+        symbol [ value %tmp.12 52 56 61 ];
+        %tmp.13 = as %tmp.12 { (!Null) };
+        %tmp.14 = invoke %tmp.10 %tmp.11(%tmp.13);
+        lputv %parsedData.1 %tmp.14;
+        symbol [ parsedData %parsedData.1 52 16 26 ];
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 53 12 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_12_55_12_if_stmt:
+        %tmp.15 = lgetv %parsedData.1;
+        symbol [ parsedData %tmp.15 53 16 26 ];
+        %tmp.16 = null;
+        %tmp.17 = ne %tmp.15 %tmp.16;
+        bf %tmp.17 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_12_55_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_12_55_12_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_36_55_12_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 54 16 ]
+        symbol [ _outputCallback %tmp.19 54 16 31 ];
+        %tmp.19 = getv ? :_outputCallback;
+        symbol [ invoke %tmp.20 54 32 38 ];
+        %tmp.20 = getv function %tmp.19 :invoke;
+        %tmp.21 = lgetv %parsedData.1;
+        symbol [ parsedData %tmp.21 54 39 49 ];
+        %tmp.22 = as %tmp.21 { (!Null) };
+        invoke %tmp.19 %tmp.20(%tmp.22);
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_36_55_12_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_12_55_12_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_53_12_55_12_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_59_56_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_51_8_56_8_if_end:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 57 8 ]
+        %tmp.23 = self;
+        symbol [ disconnectCurrentDevice %tmp.24 57 8 31 ];
+        %tmp.24 = getv function %tmp.23 :disconnectCurrentDevice;
+        invoke %tmp.23 %tmp.24();
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_50_14_58_4_stop:
+    }
+    [ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 60; @symbol_functiondef = [disconnectCurrentDevice,60,13,36]; ]
+    function disconnectCurrentDevice() as Void {
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_60_47_65_4_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 61 8 ]
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_8_64_8_if_stmt:
+        symbol [ _activeDevice %tmp.2 61 12 25 ];
+        %tmp.2 = getv ? :_activeDevice;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_8_64_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_8_64_8_if_true:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_35_64_8_start:
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 62 12 ]
+        symbol [ Ble %tmp.5 62 12 15 ];
+        %tmp.5 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ unpairDevice %tmp.6 62 16 28 ];
+        %tmp.6 = getv function %tmp.5 :unpairDevice;
+        symbol [ _activeDevice %tmp.8 62 29 42 ];
+        %tmp.8 = getv ? :_activeDevice;
+        %tmp.9 = as %tmp.8 { (!Null) };
+        %tmp.10 = as %tmp.9 Ble.Device;
+        symbol [ Ble %tmp.10 62 46 49 ];
+        symbol [ Device %tmp.10 62 50 56 ];
+        invoke %tmp.5 %tmp.6(%tmp.10);
+[ "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc" 63 12 ]
+        %tmp.11 = null;
+        symbol [ _activeDevice ? 63 12 25 ];
+        putv self :_activeDevice %tmp.11;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_35_64_8_stop:
+        goto @C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_8_64_8_if_end;
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_61_8_64_8_if_end:
+C__Users_razva_Desktop_INKBIRD_INKBIRD_source_DataFieldBleDelegate_mc_60_47_65_4_stop:
+    }
+}
+[ @file = "C:\Users\razva\Desktop\INKBIRD\INKBIRD\source\DataFieldBleDelegate.mc"; @line = 1; ]
+<init> {
+}
